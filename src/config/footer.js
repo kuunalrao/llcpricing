@@ -36,8 +36,8 @@ export const footerLists = [
 		title: 'Contact',
 		items: [
 			{
-				title: 'info@autoworkflow.in',
-				slug: 'mailto:info@autoworkflow.in',
+				title: 'info@autoworkflow.us',
+				slug: 'mailto:info@autoworkflow.us',
 			},
 		],
 	},

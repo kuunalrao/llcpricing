@@ -7,7 +7,7 @@ export const demos = [
 		name: 'ABC Agro Traders',
 		industry: 'Trading & Distribution',
 		summary:
-			'Order-to-delivery cycle for a mandi trading business: procurement, grading, inventory and dispatch in one flow.',
+			'Order-to-delivery for a wholesale trading business: buying, grading, inventory and dispatch in one flow.',
 		modules: ['Order-to-Delivery', 'Procurement', 'Inventory', 'Dispatch'],
 		url: 'https://sites.google.com/autoworkflow.in/abc-agro-traders-demo/home',
 	},
@@ -25,8 +25,8 @@ export const demos = [
 		name: 'ABC Beverages',
 		industry: 'Manufacturing',
 		summary:
-			'Batch production and secondary sales for a beverage plant, including route planning and expiry alerts.',
-		modules: ['Batch Production', 'Secondary Sales', 'Route Planning', 'Expiry Alerts'],
+			'Batch production and distributor sales for a beverage plant, including route planning and expiry alerts.',
+		modules: ['Batch Production', 'Distributor Sales', 'Route Planning', 'Expiry Alerts'],
 		url: 'https://sites.google.com/autoworkflow.in/abc-beverages-demo/home',
 	},
 	{
@@ -40,11 +40,11 @@ export const demos = [
 	},
 	{
 		slug: 'fmcg-distributors',
-		name: 'ABC FMCG Distributors',
+		name: 'ABC Consumer Goods',
 		industry: 'Trading & Distribution',
 		summary:
-			'Field sales beat planning, order booking, scheme management and collection follow-up for an FMCG distributor.',
-		modules: ['Field Sales', 'Beat Planning', 'Schemes', 'Collections'],
+			'Field sales routes, order booking, promotions and collection follow-up for a consumer-goods distributor.',
+		modules: ['Field Sales', 'Route Planning', 'Promotions', 'Collections'],
 		url: 'https://sites.google.com/autoworkflow.in/abc-fmcg-distributors-demo/home',
 	},
 	{
@@ -52,8 +52,8 @@ export const demos = [
 		name: 'ABC Construction Materials',
 		industry: 'Construction & Real Estate',
 		summary:
-			'Fleet dispatch, weighbridge capture and delivery challans with payment follow-up per site.',
-		modules: ['Fleet Dispatch', 'Weighbridge', 'Delivery Challans', 'Follow-ups'],
+			'Fleet dispatch, weighbridge capture and delivery notes, with payment follow-up per job site.',
+		modules: ['Fleet Dispatch', 'Weighbridge', 'Delivery Notes', 'Follow-ups'],
 		url: 'https://sites.google.com/autoworkflow.in/abc-construction-material-demo/home',
 	},
 	{
@@ -76,7 +76,7 @@ export const demos = [
 	},
 	{
 		slug: 'logistics',
-		name: 'ABC Logistics Pvt Ltd',
+		name: 'ABC Logistics',
 		industry: 'Logistics & Services',
 		summary:
 			'Trip sheets, vehicle maintenance checklists, POD uploads and freight billing for a transport fleet.',
@@ -97,8 +97,8 @@ export const demos = [
 		name: 'ABC Jewelry',
 		industry: 'Trading & Distribution',
 		summary:
-			'Karigar job-work tracking, gold and diamond weight reconciliation, showroom transfers.',
-		modules: ['Karigar Job Work', 'Weight Reconciliation', 'Transfers'],
+			'Workshop job tracking, gold and diamond weight reconciliation, and transfers between showrooms.',
+		modules: ['Workshop Jobs', 'Weight Reconciliation', 'Transfers'],
 		url: 'https://sites.google.com/autoworkflow.in/abc-jewelry-demo/home',
 	},
 	{
@@ -121,7 +121,7 @@ export const demos = [
 	},
 	{
 		slug: 'steel',
-		name: 'ABC Steel & Alloy Pvt Ltd',
+		name: 'ABC Steel & Alloys',
 		industry: 'Manufacturing',
 		summary:
 			'Coil and billet tracking, rolling mill production MIS, test certificates and dispatch.',
@@ -139,7 +139,7 @@ export const demos = [
 	},
 	{
 		slug: 'pharma',
-		name: 'ABC Pharma Pvt Ltd',
+		name: 'ABC Pharma',
 		industry: 'Manufacturing',
 		summary:
 			'GMP batch records, sample distribution, cold-chain logs and regulatory checklists.',
@@ -160,7 +160,7 @@ export const demoCategories = [
 export const featuredSystems = [
 	{
 		id: 'pioneer-ipo-crm',
-		name: 'Pioneer IPO CRM',
+		name: 'Investor pipeline',
 		industry: 'Financial services',
 		summary:
 			'Investor pipeline, KYC document tracking and follow-up cadence for an IPO advisory desk.',
@@ -172,7 +172,7 @@ export const featuredSystems = [
 	},
 	{
 		id: 'palleo-international',
-		name: 'Palleo International',
+		name: 'Export order desk',
 		industry: 'Export & trading',
 		summary:
 			'Export order desk covering buyer confirmation, documentation and shipment milestones.',
@@ -184,8 +184,8 @@ export const featuredSystems = [
 	},
 	{
 		id: 'delegation-checklist',
-		name: 'Delegation & Checklist',
-		industry: 'Cross-functional MIS',
+		name: 'Team accountability',
+		industry: 'Operations',
 		summary:
 			'Recurring task accountability with role-based checklists and staff scorecards.',
 		outcomes: [
@@ -196,7 +196,7 @@ export const featuredSystems = [
 	},
 	{
 		id: 'saifi-packaging-e2d',
-		name: 'SaifiPackaging E2D',
+		name: 'Packaging production',
 		industry: 'Packaging manufacturing',
 		summary:
 			'Enquiry-to-dispatch lifecycle for a corrugation and packaging unit.',
@@ -208,7 +208,7 @@ export const featuredSystems = [
 	},
 	{
 		id: 'omal-o2d',
-		name: 'Omal O2D System',
+		name: 'Order-to-delivery',
 		industry: 'Operations',
 		summary:
 			'Order-to-delivery tracking with bottleneck alerts for a multi-stage operation.',

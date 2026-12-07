@@ -1,5 +1,6 @@
 ﻿---
 import MainLayout from '../layouts/MainLayout.astro';
+import ContactLinks from '../components/ContactLinks.astro';
 import { featuredSystems } from '../data/demos.js';
 ---
 
@@ -25,8 +26,16 @@ import { featuredSystems } from '../data/demos.js';
 			</p>
 			<div class="hero-actions">
 				<a href="/pricing-model" class="btn-primary">See pricing</a>
-				<a href="/demo-links" class="btn-secondary">Explore sample builds</a>
+				<a
+					href="https://calendly.com/kuunal-autoworkflow/30min"
+					class="btn-secondary"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Book a 30-min call
+				</a>
 			</div>
+			<ContactLinks tone="center" />
 			<p class="scope-line">We do not do accounts, tax filings, audits, or payment gateway setup.</p>
 			<div class="hero-metrics">
 				<div>
@@ -237,11 +246,19 @@ import { featuredSystems } from '../data/demos.js';
 			<div class="cta-box">
 				<div>
 					<h2>Want to see a system like yours?</h2>
-					<p>Open a sample build, or book a 20-minute call and we will map your first module.</p>
+					<p>Open a sample system, or book a 30-minute call and we will map your first module.</p>
 				</div>
 				<div class="cta-btns">
-					<a href="/demo-links" class="btn-primary">Open the demo library</a>
-					<a href="mailto:info@autoworkflow.in?subject=Book%20a%2020-min%20call" class="btn-light">Book a call</a>
+					<a href="/demo-links" class="btn-primary">Open sample systems</a>
+					<a
+						href="https://calendly.com/kuunal-autoworkflow/30min"
+						class="btn-light"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Book a 30-min call
+					</a>
+					<ContactLinks tone="on-dark" />
 				</div>
 			</div>
 		</div>
@@ -644,7 +661,8 @@ import { featuredSystems } from '../data/demos.js';
 		}
 		.cta-box h2 { font-size: 1.7rem; margin-bottom: 0.4rem; }
 		.cta-box p { color: #bdc1c6; }
-		.cta-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+		.cta-btns { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+		.cta-btns :global(.reach) { flex-basis: 100%; margin-top: 0.15rem; }
 		.btn-light {
 			background: #ffffff;
 			color: #202124;

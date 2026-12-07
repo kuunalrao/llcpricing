@@ -1,0 +1,58 @@
+---
+const { tone = 'muted' } = Astro.props;
+---
+
+<p class:list={['reach', tone]}>
+	<a href="https://calendly.com/kuunal-autoworkflow/30min" target="_blank" rel="noopener noreferrer">
+		Calendly
+	</a>
+	<span aria-hidden="true">·</span>
+	<a href="mailto:info@autoworkflow.us">info@autoworkflow.us</a>
+	<span aria-hidden="true">·</span>
+	<a href="tel:+919953333492">+91 99533 33492</a>
+	<span aria-hidden="true">·</span>
+	<a href="https://wa.me/919953333492" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</p>
+
+<style>
+	.reach {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.35rem 0.45rem;
+		margin: 0.55rem 0 0;
+		font-size: 0.78rem;
+		line-height: 1.4;
+	}
+	.reach a {
+		text-decoration: none;
+		font-weight: 500;
+	}
+	.reach.muted {
+		color: #5f6368;
+		justify-content: flex-end;
+	}
+	.reach.muted a {
+		color: #3c4043;
+	}
+	.reach.muted a:hover {
+		color: #1a73e8;
+	}
+	.reach.center {
+		justify-content: center;
+		color: #5f6368;
+	}
+	.reach.center a {
+		color: #1a73e8;
+	}
+	.reach.on-dark {
+		color: #bdc1c6;
+		justify-content: flex-end;
+	}
+	.reach.on-dark a {
+		color: #ffffff;
+	}
+	.reach.on-dark a:hover {
+		color: #d2e3fc;
+	}
+</style>

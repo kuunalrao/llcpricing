@@ -1,12 +1,13 @@
 ﻿---
 import MainLayout from '../layouts/MainLayout.astro';
+import ContactLinks from '../components/ContactLinks.astro';
 ---
 
 <MainLayout
 	seo={{
 		title: 'Contact — AUTOWORKFLOW LLC',
 		description:
-			'Book a 20-minute call with AUTOWORKFLOW LLC. Tell us the process you want systemised and we will map the first module.',
+			'Book a 30-minute call with AUTOWORKFLOW LLC, or reach us by email, phone or WhatsApp.',
 	}}
 >
 	<section class="page-header">
@@ -24,24 +25,25 @@ import MainLayout from '../layouts/MainLayout.astro';
 		<div class="container grid">
 			<div class="card">
 				<h2>Book a call</h2>
-				<p>Pick a 20-minute slot by email — we will send a calendar invite with a Google Meet link.</p>
+				<p>Pick a 30-minute slot. We will walk through one process and tell you what to build first.</p>
 				<a
 					class="btn-primary"
-					href="mailto:info@autoworkflow.in?subject=Book%20a%2020-min%20call&body=Company%3A%0ASize%3A%0AProcess%20to%20systemise%3A%0APreferred%20time%20(EST%2FGMT)%3A"
+					href="https://calendly.com/kuunal-autoworkflow/30min"
+					target="_blank"
+					rel="noopener noreferrer"
 				>
-					Email to book a slot
+					Open Calendly
 				</a>
-				<p class="fine">
-					Include your company name, team size and the process you want to start with. It saves about ten
-					minutes on the call.
-				</p>
+				<ContactLinks />
 			</div>
 
 			<div class="card">
 				<h2>Already know what you need?</h2>
 				<p>Send the module name and a short description. We will reply with a scope, a timeline and a fixed fee.</p>
 				<ul class="detail-list">
-					<li><strong>Email</strong> <a href="mailto:info@autoworkflow.in">info@autoworkflow.in</a></li>
+					<li><strong>Email</strong> <a href="mailto:info@autoworkflow.us">info@autoworkflow.us</a></li>
+					<li><strong>Phone</strong> <a href="tel:+919953333492">+91 99533 33492</a></li>
+					<li><strong>WhatsApp</strong> <a href="https://wa.me/919953333492" target="_blank" rel="noopener noreferrer">wa.me/919953333492</a></li>
 					<li><strong>Response</strong> Within one business day</li>
 					<li><strong>Invoicing</strong> AUTOWORKFLOW LLC · USD</li>
 				</ul>
@@ -68,7 +70,7 @@ import MainLayout from '../layouts/MainLayout.astro';
 				<h3>What happens after you write</h3>
 				<ol>
 					<li>We reply within one business day with a few questions.</li>
-					<li>20-minute call to walk through your current process.</li>
+					<li>30-minute call to walk through your current process.</li>
 					<li>You get a written scope: modules, sequence, timeline, fee.</li>
 					<li>If it fits, we start with the first module.</li>
 				</ol>

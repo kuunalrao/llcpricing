@@ -24,15 +24,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const currentPath = Astro.url.pathname;
 const year = new Date().getFullYear();
 
-const isDemoSection =
-	currentPath.startsWith('/appsheet-demo') || currentPath.startsWith('/demo-links');
+const isHowItWorks = currentPath.startsWith('/appsheet-demo');
 
 const organisationSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'Organization',
 	name: 'AUTOWORKFLOW LLC',
 	url: 'https://demo.autoworkflow.us',
-	email: 'info@autoworkflow.in',
+	email: 'info@autoworkflow.us',
 	description: pageDescription,
 	address: {
 		'@type': 'PostalAddress',
@@ -164,6 +163,7 @@ const organisationSchema = {
 				position: sticky;
 				top: 0;
 				z-index: 1000;
+				display: block;
 				background: rgba(255, 255, 255, 0.96);
 				backdrop-filter: blur(10px);
 				border-bottom: 1px solid var(--border);
@@ -247,6 +247,32 @@ const organisationSchema = {
 			.nav-link.active {
 				background: #1f1f1f;
 				color: #ffffff;
+			}
+
+			.nav-cta {
+				display: flex;
+				align-items: center;
+			}
+
+			.under-nav {
+				display: flex;
+				justify-content: flex-end;
+				align-items: center;
+				gap: 0.45rem;
+				max-width: 1240px;
+				margin: 0 auto;
+				padding: 0 2rem 0.7rem;
+				font-size: 0.8rem;
+				color: #80868b;
+			}
+
+			.under-nav a {
+				color: #1a73e8;
+				font-weight: 500;
+			}
+
+			.under-nav a:hover {
+				text-decoration: underline;
 			}
 
 			.dropdown {
@@ -396,6 +422,11 @@ const organisationSchema = {
 					display: flex;
 				}
 
+				.under-nav {
+					justify-content: flex-start;
+					padding: 0 2rem 1rem;
+				}
+
 				.dropdown-menu {
 					position: static;
 					opacity: 1;
@@ -416,7 +447,7 @@ const organisationSchema = {
 				<span>
 					<span class="topbar-badge">AUTOWORKFLOW LLC</span> · Wyoming, USA — Fractional MIS &amp; workflow systems
 				</span>
-				<span>USD invoicing · Delivery team: Delhi, India · info@autoworkflow.in</span>
+				<span>USD invoicing · info@autoworkflow.us · +91 99533 33492</span>
 			</div>
 		</div>
 
@@ -447,33 +478,39 @@ const organisationSchema = {
 					<li><a href="/" class={`nav-link ${currentPath === '/' ? 'active' : ''}`}>Home</a></li>
 					<li>
 						<a href="/demo-links" class={`nav-link ${currentPath === '/demo-links' ? 'active' : ''}`}>
-							Demo Links
+							Sample systems
 						</a>
 					</li>
 					<li>
 						<a href="/pricing-model" class={`nav-link ${currentPath === '/pricing-model' ? 'active' : ''}`}>
-							Pricing Model
+							Pricing
 						</a>
-					</li>
-					<li class="dropdown">
-						<a href="/appsheet-demo" class={`nav-link ${isDemoSection ? 'active' : ''}`}>
-							AppSheet Demo <span aria-hidden="true">&#9662;</span>
-						</a>
-						<ul class="dropdown-menu">
-							<li><a href="/appsheet-demo">What we build</a></li>
-							<li><a href="/appsheet-demo#featured">Featured systems</a></li>
-							<li><a href="/demo-links">Industry samples (16)</a></li>
-						</ul>
 					</li>
 					<li>
+						<a href="/appsheet-demo" class={`nav-link ${isHowItWorks ? 'active' : ''}`}>
+							How it works
+						</a>
+					</li>
+					<li class="nav-cta">
 						<a
-							href="mailto:info@autoworkflow.in?subject=Book%20a%2020-min%20call"
+							href="https://calendly.com/kuunal-autoworkflow/30min"
 							class="btn-primary"
+							target="_blank"
+							rel="noopener noreferrer"
 						>
-							Book a call
+							Book a 30-min call
 						</a>
 					</li>
 				</ul>
+			</div>
+			<div class="under-nav">
+				<a href="https://calendly.com/kuunal-autoworkflow/30min" target="_blank" rel="noopener noreferrer">Calendly</a>
+				<span aria-hidden="true">·</span>
+				<a href="mailto:info@autoworkflow.us">info@autoworkflow.us</a>
+				<span aria-hidden="true">·</span>
+				<a href="tel:+919953333492">+91 99533 33492</a>
+				<span aria-hidden="true">·</span>
+				<a href="https://wa.me/919953333492" target="_blank" rel="noopener noreferrer">WhatsApp</a>
 			</div>
 		</header>
 
@@ -494,8 +531,8 @@ const organisationSchema = {
 					<h4>Product</h4>
 					<ul>
 						<li><a href="/pricing-model">Pricing</a></li>
-						<li><a href="/demo-links">Demo library</a></li>
-						<li><a href="/appsheet-demo">Inside a build</a></li>
+						<li><a href="/demo-links">Sample systems</a></li>
+						<li><a href="/appsheet-demo">How it works</a></li>
 						<li><a href="/faq">FAQ</a></li>
 					</ul>
 				</div>
@@ -510,9 +547,10 @@ const organisationSchema = {
 				<div>
 					<h4>Contact</h4>
 					<ul>
-						<li><a href="mailto:info@autoworkflow.in">info@autoworkflow.in</a></li>
-						<li>Response within one business day</li>
-						<li>US &amp; international clients</li>
+						<li><a href="mailto:info@autoworkflow.us">info@autoworkflow.us</a></li>
+						<li><a href="tel:+919953333492">+91 99533 33492</a></li>
+						<li><a href="https://wa.me/919953333492" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+						<li><a href="https://calendly.com/kuunal-autoworkflow/30min" target="_blank" rel="noopener noreferrer">Book a 30-min call</a></li>
 					</ul>
 				</div>
 			</div>

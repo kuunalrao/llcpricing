@@ -1,5 +1,6 @@
 ﻿---
 import MainLayout from '../layouts/MainLayout.astro';
+import ContactLinks from '../components/ContactLinks.astro';
 import { demos, demoCategories } from '../data/demos.js';
 ---
 
@@ -12,12 +13,14 @@ import { demos, demoCategories } from '../data/demos.js';
 >
 	<section class="page-header">
 		<div class="container">
-			<span class="badge">Demo library</span>
-			<h1>Sixteen working systems you can open right now.</h1>
+			<span class="badge">Sample systems</span>
+			<h1>Open a live system. See if it fits your operation.</h1>
 			<p>
-				Each build below is a live environment with sample data, built on the same stack we deliver. Open one,
-				click through the screens, then tell us which process looks closest to yours.
+				These are sample companies with sample data, so you can click through a real workflow — orders,
+				inventory, production, HR and collections. The names are placeholders. The way the system runs is what
+				we deliver.
 			</p>
+			<ContactLinks tone="center" />
 
 			<div class="controls">
 				<input
@@ -87,9 +90,17 @@ import { demos, demoCategories } from '../data/demos.js';
 					<h2>Found a process that looks like yours?</h2>
 					<p>Send us the module name. We will map it to a scope and a timeline before you commit to anything.</p>
 				</div>
-				<a href="mailto:info@autoworkflow.in?subject=Inquiry%20from%20demo%20library" class="btn-cta">
-					Talk to us
-				</a>
+				<div>
+					<a
+						href="https://calendly.com/kuunal-autoworkflow/30min"
+						class="btn-cta"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Book a 30-min call
+					</a>
+					<ContactLinks tone="on-dark" />
+				</div>
 			</div>
 		</div>
 	</section>
