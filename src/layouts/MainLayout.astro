@@ -1,39 +1,422 @@
 ---
-import { Header, Button, Footer } from '@components/odyssey-theme';
-import Layout from './Base.astro';
-import type { Props as BaseHeadProps } from '../components/head/BaseHead.astro';
-import Logo from '../components/Logo.astro';
-import settings from '../config/settings';
-import { footerLists, footerSocials } from '../config/footer';
-
-export interface Props {
-	seo?: BaseHeadProps;
-}
-
-import { nav } from '../config/nav.js';
-
-const { seo } = Astro.props as Props;
+const { title = "AUTOWORKFLOW — Fractional MIS & Business Systems" } = Astro.props;
+const currentPath = Astro.url.pathname;
 ---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <style is:global>
+    :root {
+      --bg-dark: #090d16;
+      --surface-dark: #111827;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --accent: #0ea5e9;
+      --bg-light: #f8fafc;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --white: #ffffff;
+      --radius: 10px;
+      --transition: all 0.25s ease;
+    }
 
-<Layout seo={seo}>
-	<Header rightMenu navData={nav} slot="header">
-		<span slot="logo">
-			<Logo />
-		</span>
-		<Button slot="action-item" href="/pricing">View Pricing</Button>
-	</Header>
-	<div id="page">
-		<slot />
-	</div>
-	<Footer
-		slot="footer"
-		background="var(--theme-surface-1)"
-		color="var(--theme-on-surface-1)"
-		footerLists={footerLists}
-		footerSocials={footerSocials}
-		copyrightName="AUTOWORKFLOW"
-		showPlug={settings.showPlug}
-	>
-		<Logo slot="logo" />
-	</Footer>
-</Layout>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--bg-dark);
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      padding: 0.5rem 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .topbar-badge {
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    /* Sticky Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0.9rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--bg-dark);
+      line-height: 1.1;
+    }
+
+    .brand-title span {
+      color: var(--primary);
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--text-muted);
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--text-main);
+      padding: 0.5rem 0;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--primary);
+    }
+
+    /* Dropdown Menu */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 240px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 18px 35px rgba(15, 23, 42, 0.12);
+      padding: 0.5rem;
+      list-style: none;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: var(--transition);
+    }
+
+    .dropdown:hover .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .dropdown-item {
+      position: relative;
+    }
+
+    .dropdown-item a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.6rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-main);
+      transition: var(--transition);
+    }
+
+    .dropdown-item a:hover {
+      background: var(--bg-light);
+      color: var(--primary);
+    }
+
+    /* Nested Sub-Dropdown for Web View */
+    .sub-menu {
+      position: absolute;
+      top: 0;
+      left: 100%;
+      min-width: 230px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 18px 35px rgba(15, 23, 42, 0.12);
+      padding: 0.5rem;
+      list-style: none;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateX(8px);
+      transition: var(--transition);
+    }
+
+    .dropdown-item:hover .sub-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(0);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white) !important;
+      padding: 0.65rem 1.35rem;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      display: inline-block;
+      transition: var(--transition);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--bg-dark);
+      color: #94a3b8;
+      padding: 4rem 2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-grid {
+      max-width: 1240px;
+      margin: 0 auto 2.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer-grid h4 {
+      color: var(--white);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-grid ul {
+      list-style: none;
+    }
+
+    .footer-grid li {
+      margin-bottom: 0.55rem;
+    }
+
+    .footer-grid a:hover {
+      color: #38bdf8;
+    }
+
+    .footer-bottom {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.84rem;
+    }
+
+    @media (max-width: 900px) {
+      .mobile-toggle {
+        display: block;
+      }
+
+      .nav-list {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        padding: 1.5rem 2rem;
+        border-bottom: 1px solid var(--border);
+        gap: 1rem;
+      }
+
+      .nav-list.open {
+        display: flex;
+      }
+
+      .dropdown-menu,
+      .sub-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: none;
+        padding-left: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span><span class="topbar-badge">AUTOWORKFLOW</span> — Fractional MIS &amp; AppSheet Business Systems</span>
+      <span>International Demo Portal | info@autoworkflow.in</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="brand">
+        <span class="brand-title">AUTO<span>WORKFLOW</span></span>
+        <span class="brand-sub">Fractional MIS &amp; Automation</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">&#9776;</button>
+
+      <ul class="nav-list" id="navList">
+        <li><a href="/" class={`nav-link ${currentPath === "/" ? "active" : ""}`}>Home</a></li>
+        <li><a href="/demo-links" class={`nav-link ${currentPath === "/demo-links" ? "active" : ""}`}>Demo Links</a></li>
+        <li><a href="/pricing-model" class={`nav-link ${currentPath === "/pricing-model" ? "active" : ""}`}>Pricing Model</a></li>
+        <li class="dropdown">
+          <a href="/appsheet-demo" class={`nav-link ${currentPath.startsWith("/appsheet-demo") ? "active" : ""}`}>
+            AppSheet Demo &#9662;
+          </a>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item">
+              <a href="/appsheet-demo#mobile-view">Mobile View</a>
+            </li>
+            <li class="dropdown-item">
+              <a href="/appsheet-demo#web-view">Web View &#9656;</a>
+              <ul class="sub-menu">
+                <li><a href="/appsheet-demo#pioneer-ipo-crm">Pioneer IPO CRM</a></li>
+                <li><a href="/appsheet-demo#palleo-international">Palleo International</a></li>
+                <li><a href="/appsheet-demo#delegation-checklist">Delegation &amp; Checklist</a></li>
+                <li><a href="/appsheet-demo#saifi-packaging-e2d">SaifiPackagingE2D</a></li>
+                <li><a href="/appsheet-demo#omal-o2d">OmalO2D</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><a href="/pricing-model" class="btn-primary">View Pricing</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <slot />
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>AUTOWORKFLOW</h4>
+        <p>Fractional MIS, AppSheet ERP systems, O2D workflows, and automated dashboards built for scaling businesses.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/demo-links">Demo Links</a></li>
+          <li><a href="/pricing-model">Pricing Model</a></li>
+          <li><a href="/appsheet-demo">AppSheet Demo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Featured Systems</h4>
+        <ul>
+          <li><a href="/appsheet-demo#pioneer-ipo-crm">Pioneer IPO CRM</a></li>
+          <li><a href="/appsheet-demo#palleo-international">Palleo International</a></li>
+          <li><a href="/appsheet-demo#delegation-checklist">Delegation &amp; Checklist</a></li>
+          <li><a href="/appsheet-demo#saifi-packaging-e2d">SaifiPackagingE2D</a></li>
+          <li><a href="/appsheet-demo#omal-o2d">OmalO2D</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Email: info@autoworkflow.in</li>
+          <li>International &amp; Pan-India Delivery</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; {new Date().getFullYear()} AUTOWORKFLOW. All Rights Reserved.</span>
+      <span>Fractional MIS &amp; Business Systems</span>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobileMenuBtn');
+    const list = document.getElementById('navList');
+    btn?.addEventListener('click', () => {
+      list?.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
