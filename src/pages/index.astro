@@ -1,23 +1,406 @@
 ---
-import { Container } from '@components/odyssey-theme';
-import Layout from '../layouts/MainLayout.astro';
+import MainLayout from '../layouts/MainLayout.astro';
 ---
-
-<Layout seo={{ title: 'AUTOWORKFLOW — International Demo', description: 'Fractional MIS & Business Systems for International Clients' }}>
-  <Container>
-    <section style="padding: 6rem 0 4rem; text-align: center;">
-      <h1 style="font-size: 3.2rem; font-weight: 700; margin: 0 0 1rem; letter-spacing: -0.03em; color: #0f172a;">AUTOWORKFLOW</h1>
-      <p style="font-size: 1.35rem; color: #475569; max-width: 560px; margin: 0 auto 2.5rem; line-height: 1.5;">
-        Fractional MIS & Business Systems<br/>for International Clients
-      </p>
-      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-        <a href="/pricing" style="background: #0ea5e9; color: white; padding: 0.9rem 1.8rem; border-radius: 10px; font-weight: 600; font-size: 1rem; transition: all 0.2s;">View Pricing</a>
-        <a href="/demo-links" style="background: white; color: #0ea5e9; border: 1.5px solid #0ea5e9; padding: 0.9rem 1.8rem; border-radius: 10px; font-weight: 600; font-size: 1rem;">See Demos</a>
+<MainLayout title="AUTOWORKFLOW | Fractional MIS & Business Systems">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge-pill">Fractional MIS & Business Automation</span>
+        <h1>Custom AppSheet &amp; Workflow Systems Built for Scale.</h1>
+        <p class="hero-sub">
+          Explore live production demos across CRM, Order-to-Delivery (O2D), Enquiry-to-Dispatch (E2D), and automated Delegation &amp; Checklist systems engineered for international and growing enterprises.
+        </p>
+        <div class="hero-actions">
+          <a href="/appsheet-demo" class="btn-primary">Explore AppSheet Demos &rarr;</a>
+          <a href="/pricing-model" class="btn-outline">View Pricing Model</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <strong>5+</strong>
+            <span>Live Enterprise Systems</span>
+          </div>
+          <div>
+            <strong>Mobile + Web</strong>
+            <span>Cross-Platform Sync</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Automated MIS &amp; Alerts</span>
+          </div>
+        </div>
       </div>
-    </section>
-  </Container>
-</Layout>
 
-<style>
-  a:hover { transform: translateY(-1px); opacity: 0.95; }
-</style>
+      <!-- Interactive Live System Preview Card -->
+      <div class="preview-card">
+        <div class="preview-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="preview-title">Production Showcase Directory</span>
+        </div>
+        <div class="preview-body">
+          <a href="/appsheet-demo#pioneer-ipo-crm" class="system-row">
+            <div>
+              <strong>Pioneer IPO CRM</strong>
+              <span>Lead pipeline, investor tracking &amp; follow-ups</span>
+            </div>
+            <span class="tag">Web + Mobile</span>
+          </a>
+          <a href="/appsheet-demo#palleo-international" class="system-row">
+            <div>
+              <strong>Palleo International</strong>
+              <span>Export operations, shipment &amp; client workflow</span>
+            </div>
+            <span class="tag">Enterprise</span>
+          </a>
+          <a href="/appsheet-demo#delegation-checklist" class="system-row">
+            <div>
+              <strong>Delegation &amp; Checklist</strong>
+              <span>Recurring task accountability &amp; scorecards</span>
+            </div>
+            <span class="tag">MIS Core</span>
+          </a>
+          <a href="/appsheet-demo#saifi-packaging-e2d" class="system-row">
+            <div>
+              <strong>SaifiPackaging E2D</strong>
+              <span>Enquiry-to-Dispatch production lifecycle</span>
+            </div>
+            <span class="tag">Manufacturing</span>
+          </a>
+          <a href="/appsheet-demo#omal-o2d" class="system-row">
+            <div>
+              <strong>Omal O2D System</strong>
+              <span>Order-to-Delivery tracking &amp; bottleneck alerts</span>
+            </div>
+            <span class="tag">Operations</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Capabilities Section -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What We Build</span>
+        <h2>End-to-End Operational Automation</h2>
+        <p>Replace scattered spreadsheets and manual follow-ups with structured, real-time business applications.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="feature-card">
+          <div class="icon-box">📱</div>
+          <h3>Mobile &amp; Web AppSheet Apps</h3>
+          <p>Field-ready mobile apps and desktop command dashboards synced in real time with your cloud databases.</p>
+          <a href="/appsheet-demo" class="card-link">Compare Mobile vs Web View &rarr;</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box">⚙️</div>
+          <h3>O2D &amp; E2D Process Engines</h3>
+          <p>Track every order or enquiry from initial quote to final dispatch with automated stage SLAs and escalations.</p>
+          <a href="/demo-links" class="card-link">Browse Live Demo Links &rarr;</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box">✅</div>
+          <h3>Delegation &amp; Checklist MIS</h3>
+          <p>Eliminate missed deadlines with automated daily/weekly checklists, WhatsApp/email reminders, and staff KPIs.</p>
+          <a href="/appsheet-demo#delegation-checklist" class="card-link">Inspect Checklist System &rarr;</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box">📊</div>
+          <h3>Fractional MIS &amp; Retainers</h3>
+          <p>Dedicated systems architecture and ongoing MIS management tailored for international and domestic teams.</p>
+          <a href="/pricing-model" class="card-link">Explore Pricing Model &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA Banner -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2>Ready to Systemize Your Operations?</h2>
+          <p>Test our live AppSheet environments or explore flexible engagement models for your business.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="/demo-links" class="btn-primary">Open Demo Directory</a>
+          <a href="/pricing-model" class="btn-light">See Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .hero {
+      background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 65%);
+      color: #ffffff;
+      padding: 5.5rem 0;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .badge-pill {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.3rem);
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      color: #cbd5e1;
+      font-size: 1.06rem;
+      margin-bottom: 2rem;
+      max-width: 580px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .btn-outline {
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #ffffff;
+      padding: 0.7rem 1.4rem;
+      border-radius: 7px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .btn-outline:hover {
+      border-color: #38bdf8;
+      color: #38bdf8;
+    }
+    .hero-metrics {
+      display: flex;
+      gap: 2.25rem;
+      flex-wrap: wrap;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hero-metrics strong {
+      display: block;
+      font-size: 1.35rem;
+      color: #38bdf8;
+    }
+    .hero-metrics span {
+      font-size: 0.82rem;
+      color: #94a3b8;
+    }
+
+    /* Preview Card */
+    .preview-card {
+      background: #1e293b;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    }
+    .preview-header {
+      background: #0f172a;
+      padding: 0.85rem 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .dot.red { background: #ef4444; }
+    .dot.yellow { background: #f59e0b; }
+    .dot.green { background: #22c55e; }
+    .preview-title {
+      margin-left: 0.5rem;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+    .preview-body {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .system-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.85rem 1rem;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+    .system-row:hover {
+      border-color: #38bdf8;
+      transform: translateX(4px);
+    }
+    .system-row strong {
+      display: block;
+      font-size: 0.94rem;
+      color: #f8fafc;
+    }
+    .system-row span {
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+    .system-row .tag {
+      background: rgba(56, 189, 248, 0.14);
+      color: #38bdf8;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.25rem 0.6rem;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    /* Section Alt */
+    .section-alt {
+      background: #f8fafc;
+      padding: 5rem 0;
+    }
+    .section-head {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 3.25rem;
+    }
+    .eyebrow {
+      color: #0284c7;
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+    .section-head h2 {
+      font-size: 2.15rem;
+      color: #0f172a;
+      margin-bottom: 0.75rem;
+    }
+    .section-head p {
+      color: #475569;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .feature-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.85rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: 0.25s;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+      border-color: #cbd5e1;
+    }
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      background: #e0f2fe;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 1.1rem;
+    }
+    .feature-card h3 {
+      font-size: 1.15rem;
+      color: #0f172a;
+      margin-bottom: 0.6rem;
+    }
+    .feature-card p {
+      color: #475569;
+      font-size: 0.92rem;
+      margin-bottom: 1.25rem;
+    }
+    .card-link {
+      color: #0284c7;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      padding: 4rem 0;
+    }
+    .cta-box {
+      background: linear-gradient(120deg, #0f172a, #1e293b);
+      color: #ffffff;
+      padding: 3rem;
+      border-radius: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .cta-box h2 {
+      font-size: 1.85rem;
+      margin-bottom: 0.4rem;
+    }
+    .cta-box p {
+      color: #cbd5e1;
+    }
+    .cta-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn-light {
+      background: #ffffff;
+      color: #0f172a;
+      padding: 0.7rem 1.4rem;
+      border-radius: 7px;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+    .btn-light:hover {
+      background: #e2e8f0;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .cta-box {
+        padding: 2rem;
+      }
+    }
+  </style>
+</MainLayout>
