@@ -1,65 +1,447 @@
 ---
-import { Container } from '@components/odyssey-theme';
-import Layout from '../layouts/MainLayout.astro';
+import MainLayout from '../layouts/MainLayout.astro';
 ---
+<MainLayout title="Pricing Model | AUTOWORKFLOW — Fractional MIS & Business Systems">
+  <div class="page-banner">
+    <span class="banner-tag">Transparent & Scalable Engagement</span>
+    <h1>Fractional MIS & Automation Pricing Model</h1>
+    <p>Flexible retainer and custom build plans tailored for international businesses and growing enterprises</p>
+  </div>
 
-<Layout seo={{ title: 'Pricing Model — AUTOWORKFLOW' }}>
-  <Container>
-    <section style="padding: 4rem 0;">
-      <div style="text-align: center; margin-bottom: 3rem;">
-        <h1 style="font-size: 2.5rem; margin: 0 0 0.75rem;">Pricing Model</h1>
-        <p style="color: #64748b; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Public anchor rates. Founding discounts available only in sales conversations.</p>
+  <section class="pricing-section">
+    <div class="container">
+      <!-- Currency / Engagement Toggle -->
+      <div class="billing-toggle">
+        <span class="toggle-label active" id="monthlyLabel">Monthly Retainer (Fractional MIS)</span>
+        <label class="switch">
+          <input type="checkbox" id="planToggle" />
+          <span class="slider"></span>
+        </label>
+        <span class="toggle-label" id="customLabel">One-Time Custom System Build</span>
       </div>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.75rem;">
+      <!-- Pricing Grid -->
+      <div class="pricing-grid" id="retainerPlans">
         <!-- Tier 1 -->
-        <div style="border: 2px solid #10b981; background: #f0fdf4; border-radius: 1.25rem; padding: 2rem; position: relative; box-shadow: 0 4px 20px rgba(16,185,129,0.08);">
-          <span style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #10b981; color: white; font-size: 0.75rem; font-weight: 700; padding: 0.4rem 1rem; border-radius: 999px;">MOST POPULAR</span>
-          <h3 style="margin-top: 0.5rem; font-size: 1.35rem;">Every Month Plan</h3>
-          <div style="font-size: 2.4rem; font-weight: 700; color: #0ea5e9; margin: 0.75rem 0;">$1,999<span style="font-size: 1.1rem; color: #64748b; font-weight: 500;">/mo</span></div>
-          <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.25rem;">Month-to-month · Cancel anytime</p>
-          <ul style="padding-left: 1.2rem; line-height: 1.7; color: #334155;">
-            <li>Full operational MIS</li>
-            <li>CRM · HR/Attendance · Inventory · Production</li>
-            <li>KRA/KPI trackers</li>
-            <li>WhatsApp Cloud API alerts</li>
-            <li>Looker Studio Executive Dashboards</li>
-            <li>Daily Support</li>
+        <div class="price-card">
+          <div class="plan-header">
+            <span class="tier-badge">Starter</span>
+            <h3>Workflow Essentials</h3>
+            <p class="plan-desc">Ideal for teams digitizing manual Excel trackers and daily checklists.</p>
+            <div class="price-box">
+              <span class="currency">$</span>
+              <span class="amount">499</span>
+              <span class="period">/ month</span>
+            </div>
+          </div>
+          <ul class="feature-list">
+            <li>✓ Up to 2 Custom AppSheet / Google Sheet Workflows</li>
+            <li>✓ Automated Daily & Weekly MIS Dashboards</li>
+            <li>✓ Delegation & Task Checklist System</li>
+            <li>✓ Email & WhatsApp Alert Triggers</li>
+            <li>✓ Weekly Maintenance & Minor Tweaks</li>
           </ul>
-          <p style="margin-top: 1.25rem; font-size: 0.9rem; color: #059669; font-weight: 500;">Zero per-user SaaS seat fees. Replaces a $10,000/mo in-house MIS engineer.</p>
+          <a href="mailto:info@autoworkflow.in?subject=Inquiry%20-%20Workflow%20Essentials%20Plan" class="btn-outline">Select Starter Plan</a>
         </div>
 
-        <!-- Tier 2 -->
-        <div style="border: 1px solid #e2e8f0; background: white; border-radius: 1.25rem; padding: 2rem; box-shadow: 0 2px 12px rgba(0,0,0,0.04);">
-          <h3 style="font-size: 1.35rem;">Single Module Build</h3>
-          <div style="font-size: 2.4rem; font-weight: 700; color: #0ea5e9; margin: 0.75rem 0;">$2,999</div>
-          <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.25rem;">Fixed One-Time Fee</p>
-          <ul style="padding-left: 1.2rem; line-height: 1.7; color: #334155;">
-            <li>1 Specific Core Module (CRM or Inventory ERP)</li>
-            <li>1–4 weeks build</li>
-            <li>30 days post-launch support</li>
+        <!-- Tier 2 (Featured) -->
+        <div class="price-card featured">
+          <div class="popular-ribbon">Most Popular</div>
+          <div class="plan-header">
+            <span class="tier-badge gold">Growth</span>
+            <h3>Fractional MIS & Operations</h3>
+            <p class="plan-desc">End-to-end O2D, E2D, and CRM automation with dedicated MIS management.</p>
+            <div class="price-box">
+              <span class="currency">$</span>
+              <span class="amount">999</span>
+              <span class="period">/ month</span>
+            </div>
+          </div>
+          <ul class="feature-list">
+            <li>✓ Up to 5 Integrated Web & Mobile AppSheet Apps</li>
+            <li>✓ Complete Order-to-Delivery (O2D) & Enquiry-to-Dispatch (E2D)</li>
+            <li>✓ Role-Based Access Control (Admin, Manager, Staff)</li>
+            <li>✓ Live Executive KPI & Bottleneck Analytics</li>
+            <li>✓ Dedicated Fractional MIS Specialist + Priority Support</li>
           </ul>
+          <a href="mailto:info@autoworkflow.in?subject=Inquiry%20-%20Fractional%20MIS%20Growth%20Plan" class="btn-primary">Get Started Now</a>
         </div>
 
         <!-- Tier 3 -->
-        <div style="border: 1px solid #e2e8f0; background: white; border-radius: 1.25rem; padding: 2rem; box-shadow: 0 2px 12px rgba(0,0,0,0.04);">
-          <h3 style="font-size: 1.35rem;">System Maintenance</h3>
-          <div style="font-size: 2.4rem; font-weight: 700; color: #0ea5e9; margin: 0.75rem 0;">$599<span style="font-size: 1.1rem; color: #64748b; font-weight: 500;">/mo</span></div>
-          <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.25rem;">Post-Build AMC</p>
-          <ul style="padding-left: 1.2rem; line-height: 1.7; color: #334155;">
-            <li>Server uptime</li>
-            <li>WhatsApp API health monitoring</li>
-            <li>Security patches & minor bug fixes</li>
+        <div class="price-card">
+          <div class="plan-header">
+            <span class="tier-badge">Enterprise</span>
+            <h3>Full-Scale ERP & Custom Suite</h3>
+            <p class="plan-desc">Multi-department architecture for manufacturing, trading, and international operations.</p>
+            <div class="price-box">
+              <span class="currency">$</span>
+              <span class="amount">1,899</span>
+              <span class="period">/ month</span>
+            </div>
+          </div>
+          <ul class="feature-list">
+            <li>✓ Unlimited Workflows Across Sales, Purchase, Inventory & HR</li>
+            <li>✓ Custom API Integrations (Accounting, CRM, Webhooks)</li>
+            <li>✓ Multi-Branch / Multi-Warehouse Data Sync</li>
+            <li>✓ Automated PDF Invoices, POs & Compliance Reports</li>
+            <li>✓ Dedicated Solution Architect & SLA Support</li>
           </ul>
-          <p style="margin-top: 1rem; font-size: 0.85rem; color: #64748b;">Available after 10–12 months of full system build.</p>
+          <a href="mailto:info@autoworkflow.in?subject=Inquiry%20-%20Enterprise%20ERP%20Suite" class="btn-outline">Book Architecture Call</a>
         </div>
       </div>
 
-      <div style="margin-top: 3.5rem; background: linear-gradient(135deg, #fffbeb, #fef3c7); border: 1px solid #f59e0b; border-radius: 1.25rem; padding: 2rem; text-align: center;">
-        <h2 style="color: #b45309; margin: 0 0 1rem; font-size: 1.6rem;">Founding Client Offers</h2>
-        <p style="font-size: 1.1rem; margin: 0.5rem 0;"><strong>First 5 Clients:</strong> Lock in at <span style="color: #b45309; font-weight: 700;">$1,499/mo</span> (Lifetime Discount)</p>
-        <p style="font-size: 1.1rem; margin: 0.5rem 0;"><strong>Risk-Free Month 1:</strong> <span style="color: #b45309; font-weight: 700;">$999</span> (50% OFF)</p>
+      <!-- One-Time Build Grid (Hidden by default) -->
+      <div class="pricing-grid hidden" id="oneTimePlans">
+        <div class="price-card">
+          <div class="plan-header">
+            <span class="tier-badge">Single Module</span>
+            <h3>Standalone AppSheet App</h3>
+            <p class="plan-desc">One-time build for a single department workflow (e.g., Delegation or CRM).</p>
+            <div class="price-box">
+              <span class="currency">$</span>
+              <span class="amount">1,200</span>
+              <span class="period">one-time</span>
+            </div>
+          </div>
+          <ul class="feature-list">
+            <li>✓ Complete Database & AppSheet UI Setup</li>
+            <li>✓ Mobile + Desktop Web View Compatibility</li>
+            <li>✓ Automated Email/PDF Notifications</li>
+            <li>✓ Team Onboarding & Video Walkthrough</li>
+            <li>✓ 30 Days Post-Launch Warranty</li>
+          </ul>
+          <a href="mailto:info@autoworkflow.in?subject=One-Time%20Build%20-%20Single%20Module" class="btn-outline">Request Scope</a>
+        </div>
+
+        <div class="price-card featured">
+          <div class="popular-ribbon">Best Value</div>
+          <div class="plan-header">
+            <span class="tier-badge gold">Core Operations</span>
+            <h3>Complete O2D / E2D System</h3>
+            <p class="plan-desc">Full business process automation from lead capture to final dispatch and payment.</p>
+            <div class="price-box">
+              <span class="currency">$</span>
+              <span class="amount">2,500</span>
+              <span class="period">one-time</span>
+            </div>
+          </div>
+          <ul class="feature-list">
+            <li>✓ End-to-End O2D, Inventory, Purchase & Approvals</li>
+            <li>✓ Executive Looker Studio / Sheets MIS Dashboard</li>
+            <li>✓ Multi-User Permissions & Audit Logs</li>
+            <li>✓ Full Source Ownership in Your Google Workspace</li>
+            <li>✓ 60 Days Priority Support & Handholding</li>
+          </ul>
+          <a href="mailto:info@autoworkflow.in?subject=One-Time%20Build%20-%20Complete%20O2D%20System" class="btn-primary">Schedule Demo</a>
+        </div>
+
+        <div class="price-card">
+          <div class="plan-header">
+            <span class="tier-badge">Custom Enterprise</span>
+            <h3>Multi-Plant / Custom ERP</h3>
+            <p class="plan-desc">Bespoke architecture tailored to complex manufacturing or global supply chains.</p>
+            <div class="price-box">
+              <span class="amount">Custom</span>
+              <span class="period">quote</span>
+            </div>
+          </div>
+          <ul class="feature-list">
+            <li>✓ Custom Process Mapping & SOP Blueprinting</li>
+            <li>✓ Cross-Platform Integrations & Custom Scripts</li>
+            <li>✓ Legacy Data Migration & Cleansing</li>
+            <li>✓ On-Site / Live Remote Training Sessions</li>
+            <li>✓ Optional Annual Maintenance Contract (AMC)</li>
+          </ul>
+          <a href="mailto:info@autoworkflow.in?subject=Custom%20Enterprise%20Quote" class="btn-outline">Contact Sales</a>
+        </div>
       </div>
-    </section>
-  </Container>
-</Layout>
+
+      <!-- How It Works / Engagement Process -->
+      <div class="process-box">
+        <h2>How Our Engagement Works</h2>
+        <div class="process-grid">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h4>Process Audit</h4>
+            <p>We map your current spreadsheets, bottlenecks, and approval flows in a 30-minute discovery call.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h4>Rapid Prototype</h4>
+            <p>We build a working AppSheet & MIS prototype tailored to your exact industry terminology within days.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h4>Team Rollout</h4>
+            <p>We deploy Mobile & Web views, set user permissions, and train your staff for seamless adoption.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">04</span>
+            <h4>Continuous MIS</h4>
+            <p>We monitor data accuracy, refine dashboards, and scale workflows as your business grows.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .banner-tag {
+      display: inline-block;
+      color: #60a5fa;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+    .pricing-section {
+      background: #f8fafc;
+      padding: 4.5rem 0;
+    }
+    .billing-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+    }
+    .toggle-label {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #64748b;
+      transition: 0.25s;
+    }
+    .toggle-label.active {
+      color: #0f172a;
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 54px;
+      height: 28px;
+    }
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #0f172a;
+      transition: 0.3s;
+      border-radius: 34px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 20px;
+      width: 20px;
+      left: 4px;
+      bottom: 4px;
+      background-color: white;
+      transition: 0.3s;
+      border-radius: 50%;
+    }
+    input:checked + .slider {
+      background-color: #2563eb;
+    }
+    input:checked + .slider:before {
+      transform: translateX(26px);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      align-items: stretch;
+    }
+    .pricing-grid.hidden {
+      display: none;
+    }
+    .price-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 2.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .price-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 30px rgba(15, 23, 42, 0.08);
+    }
+    .price-card.featured {
+      border: 2px solid #2563eb;
+      box-shadow: 0 15px 30px rgba(37, 99, 235, 0.12);
+    }
+    .popular-ribbon {
+      position: absolute;
+      top: -13px;
+      right: 24px;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 0.25rem 0.85rem;
+      border-radius: 50px;
+    }
+    .tier-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.25rem 0.7rem;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+    }
+    .tier-badge.gold {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+    .price-card h3 {
+      font-size: 1.4rem;
+      color: #0f172a;
+      margin-bottom: 0.5rem;
+    }
+    .plan-desc {
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    .price-box {
+      padding: 1rem 0;
+      border-top: 1px solid #f1f5f9;
+      border-bottom: 1px solid #f1f5f9;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.2rem;
+    }
+    .currency {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .amount {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1;
+    }
+    .period {
+      font-size: 0.9rem;
+      color: #64748b;
+      margin-left: 0.25rem;
+    }
+    .feature-list {
+      list-style: none;
+      margin-bottom: 2rem;
+      flex-grow: 1;
+    }
+    .feature-list li {
+      font-size: 0.92rem;
+      color: #334155;
+      margin-bottom: 0.75rem;
+      line-height: 1.45;
+    }
+    .btn-outline {
+      display: block;
+      text-align: center;
+      padding: 0.75rem 1.25rem;
+      border: 1px solid #0f172a;
+      color: #0f172a;
+      border-radius: 6px;
+      font-weight: 700;
+      transition: 0.25s;
+    }
+    .btn-outline:hover {
+      background: #0f172a;
+      color: #ffffff;
+    }
+    .btn-primary {
+      display: block;
+      text-align: center;
+      padding: 0.75rem 1.25rem;
+      background: #2563eb;
+      color: #ffffff;
+      border-radius: 6px;
+      font-weight: 700;
+      transition: 0.25s;
+    }
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    .process-box {
+      margin-top: 5rem;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 3rem 2.5rem;
+    }
+    .process-box h2 {
+      text-align: center;
+      color: #0f172a;
+      font-size: 1.85rem;
+      margin-bottom: 2.5rem;
+    }
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+    .step-num {
+      display: inline-block;
+      font-weight: 800;
+      font-size: 0.85rem;
+      color: #2563eb;
+      background: #eff6ff;
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
+    }
+    .step h4 {
+      color: #0f172a;
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+    .step p {
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+
+  <script>
+    const toggle = document.getElementById('planToggle') as HTMLInputElement | null;
+    const retainerPlans = document.getElementById('retainerPlans');
+    const oneTimePlans = document.getElementById('oneTimePlans');
+    const monthlyLabel = document.getElementById('monthlyLabel');
+    const customLabel = document.getElementById('customLabel');
+
+    toggle?.addEventListener('change', () => {
+      if (toggle.checked) {
+        retainerPlans?.classList.add('hidden');
+        oneTimePlans?.classList.remove('hidden');
+        monthlyLabel?.classList.remove('active');
+        customLabel?.classList.add('active');
+      } else {
+        oneTimePlans?.classList.add('hidden');
+        retainerPlans?.classList.remove('hidden');
+        customLabel?.classList.remove('active');
+        monthlyLabel?.classList.add('active');
+      }
+    });
+  </script>
+</MainLayout>
