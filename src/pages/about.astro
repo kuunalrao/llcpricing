@@ -1,15 +1,182 @@
 ---
-import { Container } from '@components/odyssey-theme';
-import Layout from '../layouts/MainLayout.astro';
+import MainLayout from '../layouts/MainLayout.astro';
 ---
 
-<Layout seo={{ title: 'About — AUTOWORKFLOW' }}>
-  <Container>
-    <section style="padding: 3rem 0; max-width: 700px;">
-      <h1>About AUTOWORKFLOW</h1>
-      <p>We build custom business systems using Google Workspace tools for international SMEs and growing companies.</p>
-      <p>Our focus is Fractional MIS — operational dashboards, CRM, inventory, HR, and production tracking — without per-user SaaS seat fees.</p>
-      <p>Based in Delhi, serving international clients through our US entity structure.</p>
-    </section>
-  </Container>
-</Layout>
+<MainLayout
+	seo={{
+		title: 'About — AUTOWORKFLOW LLC',
+		description:
+			'AUTOWORKFLOW LLC is a Wyoming company with a delivery team in Delhi, India. We build and run operational MIS systems on Google Workspace for growing businesses.',
+	}}
+>
+	<section class="page-header">
+		<div class="container">
+			<span class="badge">About</span>
+			<h1>A systems team you rent, not a software licence you renew.</h1>
+			<p>
+				AUTOWORKFLOW exists because most growing businesses do not need another SaaS subscription. They need
+				someone who understands the operation, builds the system around it and stays to run it.
+			</p>
+		</div>
+	</section>
+
+	<section class="body">
+		<div class="container">
+			<div class="grid">
+				<div class="card">
+					<h2>How we work</h2>
+					<p>
+						We start with your process, not a template. Each module is scoped, built and trained on before the
+						next one begins — so the business keeps running while the system grows underneath it.
+					</p>
+					<p>
+						Everything is built inside your Google Workspace. Your team uses a phone app and a browser, not a
+						new tool to learn. When something breaks or changes, you message the same people who built it.
+					</p>
+				</div>
+				<div class="card">
+					<h2>Why the pricing looks different</h2>
+					<p>
+						Per-seat software is priced on headcount, so the bill grows exactly when your team does. We price
+						the outcome instead: a fixed monthly fee for the systems department, regardless of how many people
+						log in.
+					</p>
+					<p>
+						That is also why adding a module does not mean a new licence. It means the same team builds the
+						next thing.
+					</p>
+				</div>
+			</div>
+
+			<div class="facts">
+				<div>
+					<strong>AUTOWORKFLOW LLC</strong>
+					<span>Wyoming, USA · principal office Sheridan, WY</span>
+				</div>
+				<div>
+					<strong>Delivery team</strong>
+					<span>Delhi, India · overlap with US Eastern and UK hours</span>
+				</div>
+				<div>
+					<strong>Stack</strong>
+					<span>Google Workspace, AppSheet, custom web apps, Looker Studio, WhatsApp API</span>
+				</div>
+				<div>
+					<strong>Engagement</strong>
+					<span>Monthly fractional MIS, single module builds, AMC</span>
+				</div>
+			</div>
+
+			<div class="nos">
+				<h2>What we are not</h2>
+				<ul>
+					<li>Not an accounting firm — we do not keep books, file taxes or run audits.</li>
+					<li>Not a payment processor — we do not set up gateways or merchant accounts.</li>
+					<li>Not a software reseller — we do not sell per-seat licences.</li>
+					<li>Not a body-shop — you get a working system and the person who owns it, not a timesheet.</li>
+				</ul>
+			</div>
+
+			<div class="cta-box">
+				<div>
+					<h2>Want the short version?</h2>
+					<p>Pricing, what is included, and what is not — on one page.</p>
+				</div>
+				<a href="/pricing-model" class="btn-cta">See pricing</a>
+			</div>
+		</div>
+	</section>
+
+	<style>
+		.page-header {
+			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
+			color: #ffffff;
+			padding: 4rem 0 3.25rem;
+		}
+		.badge {
+			display: inline-block;
+			background: rgba(56, 189, 248, 0.14);
+			color: #38bdf8;
+			border: 1px solid rgba(56, 189, 248, 0.35);
+			padding: 0.3rem 0.85rem;
+			border-radius: 999px;
+			font-size: 0.72rem;
+			font-weight: 700;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+			margin-bottom: 1rem;
+		}
+		.page-header h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); margin-bottom: 0.85rem; max-width: 760px; }
+		.page-header p { color: #cbd5e1; max-width: 660px; }
+
+		.body { background: #f8fafc; padding: 3.5rem 0 4.5rem; }
+		.grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+			gap: 1.5rem;
+		}
+		.card {
+			background: #ffffff;
+			border: 1px solid #e2e8f0;
+			border-radius: 12px;
+			padding: 2rem;
+		}
+		.card h2 { font-size: 1.2rem; margin-bottom: 0.7rem; }
+		.card p { color: #475569; font-size: 0.91rem; margin-bottom: 0.9rem; }
+
+		.facts {
+			margin-top: 1.5rem;
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+			gap: 1.25rem;
+			background: #ffffff;
+			border: 1px solid #e2e8f0;
+			border-radius: 12px;
+			padding: 1.75rem 2rem;
+		}
+		.facts strong { display: block; font-size: 0.85rem; color: #0f172a; margin-bottom: 0.2rem; }
+		.facts span { font-size: 0.82rem; color: #64748b; }
+
+		.nos {
+			margin-top: 1.5rem;
+			background: #ffffff;
+			border: 1px solid #e2e8f0;
+			border-radius: 12px;
+			padding: 2rem;
+		}
+		.nos h2 { font-size: 1.2rem; margin-bottom: 0.9rem; }
+		.nos ul { list-style: none; display: grid; gap: 0.55rem; }
+		.nos li {
+			position: relative;
+			padding-left: 1.3rem;
+			font-size: 0.88rem;
+			color: #475569;
+		}
+		.nos li::before { content: '—'; position: absolute; left: 0; color: #94a3b8; }
+
+		.cta-box {
+			margin-top: 1.5rem;
+			background: linear-gradient(120deg, #0f172a, #1e293b);
+			color: #ffffff;
+			padding: 2.25rem;
+			border-radius: 14px;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			gap: 1.5rem;
+			flex-wrap: wrap;
+		}
+		.cta-box h2 { font-size: 1.4rem; margin-bottom: 0.3rem; }
+		.cta-box p { color: #cbd5e1; font-size: 0.9rem; }
+		.btn-cta {
+			background: #ffffff;
+			color: #0f172a;
+			padding: 0.7rem 1.35rem;
+			border-radius: 7px;
+			font-weight: 700;
+			font-size: 0.88rem;
+			white-space: nowrap;
+		}
+		.btn-cta:hover { background: #e2e8f0; }
+	</style>
+</MainLayout>

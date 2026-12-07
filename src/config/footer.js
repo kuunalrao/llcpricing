@@ -15,16 +15,20 @@ export const footerLists = [
 				slug: '/',
 			},
 			{
-				title: 'Demo Links',
+				title: 'Demo Library',
 				slug: '/demo-links',
 			},
 			{
-				title: 'Pricing Model',
-				slug: '/pricing',
+				title: 'Pricing',
+				slug: '/pricing-model',
 			},
 			{
-				title: 'AppSheet Demo',
-				slug: '/appsheet',
+				title: 'Inside a Build',
+				slug: '/appsheet-demo',
+			},
+			{
+				title: 'FAQ',
+				slug: '/faq',
 			},
 		],
 	},

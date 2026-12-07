@@ -1,16 +1,159 @@
 ---
-import { Container } from '@components/odyssey-theme';
-import Layout from '../layouts/MainLayout.astro';
+import MainLayout from '../layouts/MainLayout.astro';
 ---
 
-<Layout seo={{ title: 'Contact — AUTOWORKFLOW' }}>
-  <Container>
-    <section style="padding: 3rem 0; max-width: 700px;">
-      <h1>Contact</h1>
-      <p>For international clients interested in Fractional MIS or custom system builds.</p>
-      <p><strong>Email:</strong> info@autoworkflow.in</p>
-      <p><strong>Website:</strong> demo.autoworkflow.us</p>
-      <p>Or book a call through the Get Started button in the header.</p>
-    </section>
-  </Container>
-</Layout>
+<MainLayout
+	seo={{
+		title: 'Contact — AUTOWORKFLOW LLC',
+		description:
+			'Book a 20-minute call with AUTOWORKFLOW LLC. Tell us the process you want systemised and we will map the first module.',
+	}}
+>
+	<section class="page-header">
+		<div class="container">
+			<span class="badge">Contact</span>
+			<h1>Tell us the process that hurts.</h1>
+			<p>
+				One short call is enough for us to tell you what to build first, roughly how long it takes, and whether
+				the monthly plan or a single module makes more sense for you.
+			</p>
+		</div>
+	</section>
+
+	<section class="body">
+		<div class="container grid">
+			<div class="card">
+				<h2>Book a call</h2>
+				<p>Pick a 20-minute slot by email — we will send a calendar invite with a Google Meet link.</p>
+				<a
+					class="btn-primary"
+					href="mailto:info@autoworkflow.in?subject=Book%20a%2020-min%20call&body=Company%3A%0ASize%3A%0AProcess%20to%20systemise%3A%0APreferred%20time%20(EST%2FGMT)%3A"
+				>
+					Email to book a slot
+				</a>
+				<p class="fine">
+					Include your company name, team size and the process you want to start with. It saves about ten
+					minutes on the call.
+				</p>
+			</div>
+
+			<div class="card">
+				<h2>Already know what you need?</h2>
+				<p>Send the module name and a short description. We will reply with a scope, a timeline and a fixed fee.</p>
+				<ul class="detail-list">
+					<li><strong>Email</strong> <a href="mailto:info@autoworkflow.in">info@autoworkflow.in</a></li>
+					<li><strong>Response</strong> Within one business day</li>
+					<li><strong>Invoicing</strong> AUTOWORKFLOW LLC · USD</li>
+				</ul>
+				<p class="fine">
+					Prefer to look first? Open the <a href="/demo-links">demo library</a> and send us the build closest
+					to your process.
+				</p>
+			</div>
+		</div>
+
+		<div class="container entity">
+			<div>
+				<h3>Entity &amp; delivery</h3>
+				<p>
+					<strong>AUTOWORKFLOW LLC</strong> — Wyoming, USA (principal office: Sheridan, WY). Invoices are
+					issued in USD by the US entity.
+				</p>
+				<p>
+					Delivery team based in Delhi, India. Working overlap with US Eastern and UK business hours, with
+					handoffs documented in writing so nothing depends on a single call.
+				</p>
+			</div>
+			<div>
+				<h3>What happens after you write</h3>
+				<ol>
+					<li>We reply within one business day with a few questions.</li>
+					<li>20-minute call to walk through your current process.</li>
+					<li>You get a written scope: modules, sequence, timeline, fee.</li>
+					<li>If it fits, we start with the first module.</li>
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<style>
+		.page-header {
+			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
+			color: #ffffff;
+			padding: 4rem 0 3.25rem;
+		}
+		.badge {
+			display: inline-block;
+			background: rgba(56, 189, 248, 0.14);
+			color: #38bdf8;
+			border: 1px solid rgba(56, 189, 248, 0.35);
+			padding: 0.3rem 0.85rem;
+			border-radius: 999px;
+			font-size: 0.72rem;
+			font-weight: 700;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+			margin-bottom: 1rem;
+		}
+		.page-header h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); margin-bottom: 0.85rem; }
+		.page-header p { color: #cbd5e1; max-width: 640px; }
+
+		.body { background: #f8fafc; padding: 3.5rem 0 4.5rem; }
+		.grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+			gap: 1.5rem;
+		}
+		.card {
+			background: #ffffff;
+			border: 1px solid #e2e8f0;
+			border-radius: 12px;
+			padding: 2rem;
+		}
+		.card h2 { font-size: 1.25rem; margin-bottom: 0.6rem; }
+		.card p { color: #475569; font-size: 0.92rem; margin-bottom: 1rem; }
+		.btn-primary {
+			display: inline-block;
+			background: #2563eb;
+			color: #ffffff;
+			padding: 0.7rem 1.3rem;
+			border-radius: 7px;
+			font-weight: 700;
+			font-size: 0.88rem;
+		}
+		.btn-primary:hover { background: #1d4ed8; }
+		.detail-list { list-style: none; margin-bottom: 1rem; }
+		.detail-list li {
+			font-size: 0.88rem;
+			color: #334155;
+			padding: 0.5rem 0;
+			border-bottom: 1px solid #f1f5f9;
+		}
+		.detail-list strong {
+			display: inline-block;
+			min-width: 92px;
+			color: #64748b;
+			font-weight: 600;
+			font-size: 0.78rem;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+		}
+		.detail-list a { color: #2563eb; }
+		.fine { font-size: 0.82rem; color: #64748b; }
+
+		.entity {
+			margin-top: 1.5rem;
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+			gap: 2rem;
+			background: #ffffff;
+			border: 1px solid #e2e8f0;
+			border-radius: 12px;
+			padding: 2rem;
+		}
+		.entity h3 { font-size: 1rem; margin-bottom: 0.6rem; }
+		.entity p { font-size: 0.88rem; color: #475569; margin-bottom: 0.7rem; }
+		.entity ol { padding-left: 1.1rem; }
+		.entity li { font-size: 0.88rem; color: #475569; margin-bottom: 0.45rem; }
+	</style>
+</MainLayout>

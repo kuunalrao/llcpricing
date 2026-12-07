@@ -1,25 +1,206 @@
 ---
-import { Container } from '@components/odyssey-theme';
-import Layout from '../layouts/MainLayout.astro';
+import MainLayout from '../layouts/MainLayout.astro';
+
+const groups = [
+	{
+		title: 'Engagement',
+		items: [
+			{
+				q: 'What exactly is a "fractional MIS team"?',
+				a: 'It is the function of an in-house MIS hire, delivered as a monthly service. We map your processes, build the modules one by one, train your staff and then run and improve the system while you get on with the business.'
+			},
+			{
+				q: 'How quickly does the first module go live?',
+				a: 'Typically one to four weeks from the blueprint, depending on complexity and how fast your team can confirm the workflow. We will give you a dated plan before we start.'
+			},
+			{
+				q: 'Do you work with companies outside the US?',
+				a: 'Yes. We work with US, UK and other international clients. Invoicing is in USD, and calls are scheduled in your time zone.'
+			}
+		]
+	},
+	{
+		title: 'Pricing & billing',
+		items: [
+			{
+				q: 'What does the monthly plan cost?',
+				a: '$1,999 per month, month to month. Founding clients can lock $1,499 per month for twelve months, or take their first month at $999. The one-time single module build is $2,999, and the maintenance-only AMC after full build-out is $599 per month.'
+			},
+			{
+				q: 'Do we pay per user?',
+				a: 'No. The fee does not change with headcount. We do not resell seats, so adding staff costs you nothing beyond your existing Google Workspace plan.'
+			},
+			{
+				q: 'Who invoices us and in what currency?',
+				a: 'AUTOWORKFLOW LLC (Wyoming, USA) invoices in USD. Payment is by card or ACH/wire transfer.'
+			},
+			{
+				q: 'Can we cancel?',
+				a: 'The monthly plan runs month to month with 30 days\' notice. The single module build and the AMC are governed by the agreement you sign at the start — we do not lock clients into annual contracts by default.'
+			},
+			{
+				q: 'Are there hidden charges?',
+				a: 'No. Third-party software licences, hardware and any payment-gateway or accounting work are out of scope, so they are never part of our fee. If a request is outside the agreed scope, we quote it before doing it.'
+			}
+		]
+	},
+	{
+		title: 'Delivery & capacity',
+		items: [
+			{
+				q: 'How many staff can the system handle?',
+				a: 'In practice, 20–150 active users per app module is the safe range, and 500+ across separate department apps. If your volumes need a different backend, we will tell you before you sign rather than after.'
+			},
+			{
+				q: 'What is the support model?',
+				a: 'A 24-business-hour response SLA on the monthly plan, with priority for anything that blocks daily operations. Requests are tracked as work tickets so nothing gets lost in a chat thread.'
+			},
+			{
+				q: 'What happens when the build is finished?',
+				a: 'You can stay on the monthly plan for continuous improvements, or move to the AMC ($599/month) if you only need maintenance. The system keeps running either way.'
+			}
+		]
+	},
+	{
+		title: 'Data, ownership & limits',
+		items: [
+			{
+				q: 'Where does our data live?',
+				a: 'In your Google Workspace, under your accounts. We do not copy your business data into our systems, and we do not hold it hostage if the engagement ends.'
+			},
+			{
+				q: 'Who owns the apps and automation?',
+				a: 'You do. The sheets, apps and dashboards are built inside your environment. We retain rights to our reusable scripts and templates, which means we can bring the same building blocks to your next module quickly.'
+			},
+			{
+				q: 'What is not included?',
+				a: 'Payment gateway and merchant account setup, bookkeeping and accounting books, tax filing and statutory audits, third-party licences, and hardware. We build and run operational systems — we are not your accountant or payment processor.'
+			},
+			{
+				q: 'Can you connect to our existing software?',
+				a: 'Usually. We integrate through APIs and webhooks where the other system exposes them. If a connection is not realistic, we will say so rather than build something brittle.'
+			}
+		]
+	}
+];
 ---
 
-<Layout seo={{ title: 'FAQ — AUTOWORKFLOW' }}>
-  <Container>
-    <section style="padding: 3rem 0; max-width: 700px;">
-      <h1>FAQ</h1>
-      <div style="margin-top: 2rem;">
-        <h3>What is the standard monthly retainer?</h3>
-        <p>$1,999/month for the full Fractional MIS plan. Founding clients can lock in at $1,499/month.</p>
+<MainLayout
+	seo={{
+		title: 'FAQ — AUTOWORKFLOW LLC',
+		description:
+			'Answers on engagement, USD pricing, billing, capacity, data ownership and what is out of scope for a fractional MIS partnership.',
+	}}
+>
+	<section class="page-header">
+		<div class="container">
+			<span class="badge">FAQ</span>
+			<h1>Questions we get before the first call.</h1>
+			<p>If yours is not here, email us — we answer within one business day.</p>
+		</div>
+	</section>
 
-        <h3>Is there a one-time option?</h3>
-        <p>Yes. Single Module Build is $2,999 (fixed). AMC is $599/month after 10–12 months of full system use.</p>
+	<section class="body">
+		<div class="container">
+			{groups.map((group) => (
+				<div class="group">
+					<h2>{group.title}</h2>
+					{group.items.map((item) => (
+						<details>
+							<summary>{item.q}</summary>
+							<p>{item.a}</p>
+						</details>
+					))}
+				</div>
+			))}
 
-        <h3>Do you charge per user?</h3>
-        <p>No. Zero per-user SaaS seat fees. You replace the cost of an in-house MIS engineer.</p>
+			<div class="cta-box">
+				<div>
+					<h2>Still deciding?</h2>
+					<p>Send us one process. We will tell you what it takes to systemise it.</p>
+				</div>
+				<a href="mailto:info@autoworkflow.in?subject=Question%20about%20AUTOWORKFLOW" class="btn-cta">
+					Email us
+				</a>
+			</div>
+		</div>
+	</section>
 
-        <h3>Can I cancel anytime?</h3>
-        <p>Yes. The monthly plan is month-to-month.</p>
-      </div>
-    </section>
-  </Container>
-</Layout>
+	<style>
+		.page-header {
+			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
+			color: #ffffff;
+			padding: 4rem 0 3.25rem;
+		}
+		.badge {
+			display: inline-block;
+			background: rgba(56, 189, 248, 0.14);
+			color: #38bdf8;
+			border: 1px solid rgba(56, 189, 248, 0.35);
+			padding: 0.3rem 0.85rem;
+			border-radius: 999px;
+			font-size: 0.72rem;
+			font-weight: 700;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+			margin-bottom: 1rem;
+		}
+		.page-header h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); margin-bottom: 0.85rem; }
+		.page-header p { color: #cbd5e1; max-width: 620px; }
+
+		.body { background: #f8fafc; padding: 3.5rem 0 4.5rem; }
+		.group { max-width: 820px; margin: 0 auto 2.5rem; }
+		.group h2 {
+			font-size: 0.8rem;
+			text-transform: uppercase;
+			letter-spacing: 1.6px;
+			color: #0284c7;
+			margin-bottom: 0.85rem;
+		}
+		details {
+			background: #ffffff;
+			border: 1px solid #e2e8f0;
+			border-radius: 9px;
+			padding: 1rem 1.25rem;
+			margin-bottom: 0.6rem;
+		}
+		summary {
+			cursor: pointer;
+			font-weight: 600;
+			font-size: 0.93rem;
+			color: #0f172a;
+		}
+		details p {
+			margin-top: 0.6rem;
+			font-size: 0.88rem;
+			color: #475569;
+			line-height: 1.6;
+		}
+
+		.cta-box {
+			max-width: 820px;
+			margin: 0 auto;
+			background: linear-gradient(120deg, #0f172a, #1e293b);
+			color: #ffffff;
+			padding: 2.25rem;
+			border-radius: 14px;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			gap: 1.5rem;
+			flex-wrap: wrap;
+		}
+		.cta-box h2 { font-size: 1.4rem; margin-bottom: 0.3rem; }
+		.cta-box p { color: #cbd5e1; font-size: 0.9rem; }
+		.btn-cta {
+			background: #ffffff;
+			color: #0f172a;
+			padding: 0.7rem 1.35rem;
+			border-radius: 7px;
+			font-weight: 700;
+			font-size: 0.88rem;
+			white-space: nowrap;
+		}
+		.btn-cta:hover { background: #e2e8f0; }
+	</style>
+</MainLayout>

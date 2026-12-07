@@ -1,0 +1,7 @@
+{
+	"redirects": [
+		{ "source": "/appsheet", "destination": "/appsheet-demo", "permanent": true },
+		{ "source": "/services", "destination": "/pricing-model", "permanent": true },
+		{ "source": "/pricing", "destination": "/pricing-model", "permanent": true }
+	]
+}

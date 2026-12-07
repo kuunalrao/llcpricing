@@ -1,41 +1,82 @@
 ---
-import { Button, Container, TextCardSection } from '@components/odyssey-theme';
-import Layout from '../layouts/Page.astro';
-
-const seo = {
-	title: 'Get Started using the Astro Odyssey Theme',
-	description: 'Get started on how to setup and use this Astro theme.',
-};
+import MainLayout from '../layouts/MainLayout.astro';
 ---
 
-<Layout {seo}>
-	<Container>
-		<TextCardSection>
-			<h1>404</h1>
-			<h2>Page Not Found 👀</h2>
-			<div class="cta-buttons__container">
-				<Button href="/">Return Home</Button>
+<MainLayout
+	seo={{
+		title: 'Page not found — AUTOWORKFLOW LLC',
+		description: 'The page you were looking for does not exist. Browse the demo library or see pricing instead.',
+	}}
+>
+	<section class="notfound">
+		<div class="container">
+			<span class="code">404</span>
+			<h1>That page is not here.</h1>
+			<p>
+				The link may be old, or the page may have moved. The two places most people are looking for are below.
+			</p>
+			<div class="actions">
+				<a href="/demo-links" class="btn-primary">Open the demo library</a>
+				<a href="/pricing-model" class="btn-outline">See pricing</a>
 			</div>
-		</TextCardSection>
-	</Container>
-</Layout>
+			<p class="small">
+				Still stuck? Email <a href="mailto:info@autoworkflow.in">info@autoworkflow.in</a> and we will point you
+				to the right page.
+			</p>
+		</div>
+	</section>
 
-<style>
-	.cta-buttons__container {
-		display: flex;
-		flex-wrap: wrap;
-	}
-	.cta-buttons__container :global(a) {
-		margin-right: 1rem;
-		margin-bottom: 1rem;
-	}
-	.code-buttons__container {
-		margin: 1rem auto;
-		display: flex;
-		flex-wrap: wrap;
-	}
-	.code-buttons__container > a {
-		margin-right: 1rem;
-		margin-bottom: 1rem;
-	}
-</style>
+	<style>
+		.notfound {
+			padding: 6rem 0 7rem;
+			text-align: center;
+			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
+			color: #ffffff;
+			min-height: 60vh;
+		}
+		.code {
+			font-size: 0.8rem;
+			font-weight: 800;
+			letter-spacing: 3px;
+			color: #38bdf8;
+			display: block;
+			margin-bottom: 0.75rem;
+		}
+		.notfound h1 {
+			font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+			margin-bottom: 0.85rem;
+		}
+		.notfound p {
+			color: #cbd5e1;
+			max-width: 540px;
+			margin: 0 auto 1.75rem;
+		}
+		.actions {
+			display: flex;
+			gap: 0.85rem;
+			justify-content: center;
+			flex-wrap: wrap;
+		}
+		.btn-outline {
+			border: 1px solid rgba(255, 255, 255, 0.3);
+			color: #ffffff;
+			padding: 0.65rem 1.35rem;
+			border-radius: 7px;
+			font-weight: 600;
+			font-size: 0.9rem;
+		}
+		.btn-outline:hover {
+			border-color: #38bdf8;
+			color: #38bdf8;
+		}
+		.small {
+			margin-top: 2rem;
+			font-size: 0.85rem;
+			color: #94a3b8;
+		}
+		.small a {
+			color: #38bdf8;
+			text-decoration: underline;
+		}
+	</style>
+</MainLayout>
