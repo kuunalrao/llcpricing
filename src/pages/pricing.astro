@@ -1,0 +1,59 @@
+---
+import { Container } from '@components/odyssey-theme';
+import Layout from '../layouts/MainLayout.astro';
+---
+
+<Layout seo={{ title: 'Pricing Model — AUTOWORKFLOW' }}>
+  <Container>
+    <section style="padding: 3rem 0;">
+      <h1>Pricing Model</h1>
+      <p style="color: #64748b;">Public anchor rates for international clients.</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+        <div style="border: 2px solid #10b981; background: #f0fdf4; border-radius: 1rem; padding: 1.5rem; position: relative;">
+          <span style="position: absolute; top: -12px; left: 1.5rem; background: #10b981; color: white; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.75rem; border-radius: 999px;">MOST POPULAR</span>
+          <h3>Every Month Plan</h3>
+          <div style="font-size: 2rem; font-weight: 700; color: #0ea5e9;">$1,999<span style="font-size: 1rem; color: #64748b;">/mo</span></div>
+          <p style="font-size: 0.85rem; color: #64748b;">Month-to-month · Cancel anytime</p>
+          <ul>
+            <li>Full operational MIS</li>
+            <li>CRM · HR/Attendance · Inventory · Production</li>
+            <li>KRA/KPI trackers</li>
+            <li>WhatsApp Cloud API alerts</li>
+            <li>Looker Studio Executive Dashboards</li>
+            <li>Daily Support</li>
+          </ul>
+          <p style="font-size: 0.85rem; color: #059669;"><strong>Key Pitch:</strong> Zero per-user SaaS seat fees.</p>
+        </div>
+
+        <div style="border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1.5rem;">
+          <h3>Single Module Build</h3>
+          <div style="font-size: 2rem; font-weight: 700; color: #0ea5e9;">$2,999</div>
+          <p style="font-size: 0.85rem; color: #64748b;">Fixed One-Time Fee</p>
+          <ul>
+            <li>1 Specific Core Module</li>
+            <li>1–4 weeks build</li>
+            <li>30 days post-launch support</li>
+          </ul>
+        </div>
+
+        <div style="border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1.5rem;">
+          <h3>System Maintenance</h3>
+          <div style="font-size: 2rem; font-weight: 700; color: #0ea5e9;">$599<span style="font-size: 1rem; color: #64748b;">/mo</span></div>
+          <p style="font-size: 0.85rem; color: #64748b;">Post-Build AMC</p>
+          <ul>
+            <li>Server uptime</li>
+            <li>WhatsApp API monitoring</li>
+            <li>Security patches & minor fixes</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top: 3rem; background: #fffbeb; border: 1px solid #f59e0b; border-radius: 1rem; padding: 1.5rem;">
+        <h2 style="color: #b45309;">Founding Client Offers</h2>
+        <p><strong>First 5 Clients:</strong> Lock in at <strong>$1,499/mo</strong> (Lifetime)</p>
+        <p><strong>Risk-Free Month 1:</strong> $999 (50% OFF)</p>
+      </div>
+    </section>
+  </Container>
+</Layout>
