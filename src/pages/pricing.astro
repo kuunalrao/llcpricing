@@ -5,17 +5,20 @@ import Layout from '../layouts/MainLayout.astro';
 
 <Layout seo={{ title: 'Pricing Model — AUTOWORKFLOW' }}>
   <Container>
-    <section style="padding: 3rem 0;">
-      <h1>Pricing Model</h1>
-      <p style="color: #64748b;">Public anchor rates for international clients.</p>
+    <section style="padding: 4rem 0;">
+      <div style="text-align: center; margin-bottom: 3rem;">
+        <h1 style="font-size: 2.5rem; margin: 0 0 0.75rem;">Pricing Model</h1>
+        <p style="color: #64748b; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Public anchor rates. Founding discounts available only in sales conversations.</p>
+      </div>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
-        <div style="border: 2px solid #10b981; background: #f0fdf4; border-radius: 1rem; padding: 1.5rem; position: relative;">
-          <span style="position: absolute; top: -12px; left: 1.5rem; background: #10b981; color: white; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.75rem; border-radius: 999px;">MOST POPULAR</span>
-          <h3>Every Month Plan</h3>
-          <div style="font-size: 2rem; font-weight: 700; color: #0ea5e9;">$1,999<span style="font-size: 1rem; color: #64748b;">/mo</span></div>
-          <p style="font-size: 0.85rem; color: #64748b;">Month-to-month · Cancel anytime</p>
-          <ul>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.75rem;">
+        <!-- Tier 1 -->
+        <div style="border: 2px solid #10b981; background: #f0fdf4; border-radius: 1.25rem; padding: 2rem; position: relative; box-shadow: 0 4px 20px rgba(16,185,129,0.08);">
+          <span style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #10b981; color: white; font-size: 0.75rem; font-weight: 700; padding: 0.4rem 1rem; border-radius: 999px;">MOST POPULAR</span>
+          <h3 style="margin-top: 0.5rem; font-size: 1.35rem;">Every Month Plan</h3>
+          <div style="font-size: 2.4rem; font-weight: 700; color: #0ea5e9; margin: 0.75rem 0;">$1,999<span style="font-size: 1.1rem; color: #64748b; font-weight: 500;">/mo</span></div>
+          <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.25rem;">Month-to-month · Cancel anytime</p>
+          <ul style="padding-left: 1.2rem; line-height: 1.7; color: #334155;">
             <li>Full operational MIS</li>
             <li>CRM · HR/Attendance · Inventory · Production</li>
             <li>KRA/KPI trackers</li>
@@ -23,36 +26,39 @@ import Layout from '../layouts/MainLayout.astro';
             <li>Looker Studio Executive Dashboards</li>
             <li>Daily Support</li>
           </ul>
-          <p style="font-size: 0.85rem; color: #059669;"><strong>Key Pitch:</strong> Zero per-user SaaS seat fees.</p>
+          <p style="margin-top: 1.25rem; font-size: 0.9rem; color: #059669; font-weight: 500;">Zero per-user SaaS seat fees. Replaces a $10,000/mo in-house MIS engineer.</p>
         </div>
 
-        <div style="border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1.5rem;">
-          <h3>Single Module Build</h3>
-          <div style="font-size: 2rem; font-weight: 700; color: #0ea5e9;">$2,999</div>
-          <p style="font-size: 0.85rem; color: #64748b;">Fixed One-Time Fee</p>
-          <ul>
-            <li>1 Specific Core Module</li>
+        <!-- Tier 2 -->
+        <div style="border: 1px solid #e2e8f0; background: white; border-radius: 1.25rem; padding: 2rem; box-shadow: 0 2px 12px rgba(0,0,0,0.04);">
+          <h3 style="font-size: 1.35rem;">Single Module Build</h3>
+          <div style="font-size: 2.4rem; font-weight: 700; color: #0ea5e9; margin: 0.75rem 0;">$2,999</div>
+          <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.25rem;">Fixed One-Time Fee</p>
+          <ul style="padding-left: 1.2rem; line-height: 1.7; color: #334155;">
+            <li>1 Specific Core Module (CRM or Inventory ERP)</li>
             <li>1–4 weeks build</li>
             <li>30 days post-launch support</li>
           </ul>
         </div>
 
-        <div style="border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1.5rem;">
-          <h3>System Maintenance</h3>
-          <div style="font-size: 2rem; font-weight: 700; color: #0ea5e9;">$599<span style="font-size: 1rem; color: #64748b;">/mo</span></div>
-          <p style="font-size: 0.85rem; color: #64748b;">Post-Build AMC</p>
-          <ul>
+        <!-- Tier 3 -->
+        <div style="border: 1px solid #e2e8f0; background: white; border-radius: 1.25rem; padding: 2rem; box-shadow: 0 2px 12px rgba(0,0,0,0.04);">
+          <h3 style="font-size: 1.35rem;">System Maintenance</h3>
+          <div style="font-size: 2.4rem; font-weight: 700; color: #0ea5e9; margin: 0.75rem 0;">$599<span style="font-size: 1.1rem; color: #64748b; font-weight: 500;">/mo</span></div>
+          <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.25rem;">Post-Build AMC</p>
+          <ul style="padding-left: 1.2rem; line-height: 1.7; color: #334155;">
             <li>Server uptime</li>
-            <li>WhatsApp API monitoring</li>
-            <li>Security patches & minor fixes</li>
+            <li>WhatsApp API health monitoring</li>
+            <li>Security patches & minor bug fixes</li>
           </ul>
+          <p style="margin-top: 1rem; font-size: 0.85rem; color: #64748b;">Available after 10–12 months of full system build.</p>
         </div>
       </div>
 
-      <div style="margin-top: 3rem; background: #fffbeb; border: 1px solid #f59e0b; border-radius: 1rem; padding: 1.5rem;">
-        <h2 style="color: #b45309;">Founding Client Offers</h2>
-        <p><strong>First 5 Clients:</strong> Lock in at <strong>$1,499/mo</strong> (Lifetime)</p>
-        <p><strong>Risk-Free Month 1:</strong> $999 (50% OFF)</p>
+      <div style="margin-top: 3.5rem; background: linear-gradient(135deg, #fffbeb, #fef3c7); border: 1px solid #f59e0b; border-radius: 1.25rem; padding: 2rem; text-align: center;">
+        <h2 style="color: #b45309; margin: 0 0 1rem; font-size: 1.6rem;">Founding Client Offers</h2>
+        <p style="font-size: 1.1rem; margin: 0.5rem 0;"><strong>First 5 Clients:</strong> Lock in at <span style="color: #b45309; font-weight: 700;">$1,499/mo</span> (Lifetime Discount)</p>
+        <p style="font-size: 1.1rem; margin: 0.5rem 0;"><strong>Risk-Free Month 1:</strong> <span style="color: #b45309; font-weight: 700;">$999</span> (50% OFF)</p>
       </div>
     </section>
   </Container>
