@@ -1,4 +1,4 @@
----
+﻿---
 import MainLayout from '../layouts/MainLayout.astro';
 import { featuredSystems } from '../data/demos.js';
 ---
@@ -19,7 +19,7 @@ import { featuredSystems } from '../data/demos.js';
 				it, and the owner sees the outcome without asking anyone for a status update.
 			</p>
 			<div class="header-actions">
-				<a href="/demo-links" class="btn-light">Open a sample build</a>
+				<a href="/demo-links" class="btn-primary">Open a sample build</a>
 				<a href="/pricing-model" class="btn-ghost">See pricing</a>
 			</div>
 		</div>
@@ -159,15 +159,15 @@ import { featuredSystems } from '../data/demos.js';
 
 	<style>
 		.page-header {
-			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
-			color: #ffffff;
+			background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+			color: #202124;
 			padding: 4.5rem 0 3.75rem;
 		}
 		.badge {
 			display: inline-block;
-			background: rgba(56, 189, 248, 0.14);
-			color: #38bdf8;
-			border: 1px solid rgba(56, 189, 248, 0.35);
+			background: #e8f0fe;
+			color: #1a73e8;
+			border: 1px solid #d2e3fc;
 			padding: 0.3rem 0.85rem;
 			border-radius: 999px;
 			font-size: 0.72rem;
@@ -183,35 +183,36 @@ import { featuredSystems } from '../data/demos.js';
 			max-width: 860px;
 		}
 		.page-header p {
-			color: #cbd5e1;
+			color: #5f6368;
 			max-width: 700px;
 			margin-bottom: 1.75rem;
 		}
 		.header-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
 		.btn-light {
 			background: #ffffff;
-			color: #0f172a;
+			color: #202124;
 			padding: 0.65rem 1.35rem;
 			border-radius: 7px;
 			font-weight: 700;
 			font-size: 0.88rem;
 		}
-		.btn-light:hover { background: #e2e8f0; }
+		.btn-light:hover { background: #dadce0; }
 		.btn-ghost {
-			border: 1px solid rgba(255, 255, 255, 0.3);
-			color: #ffffff;
+			border: 1px solid #dadce0;
+			color: #1a73e8;
+			background: #ffffff;
 			padding: 0.65rem 1.35rem;
 			border-radius: 7px;
 			font-weight: 600;
 			font-size: 0.88rem;
 		}
-		.btn-ghost:hover { border-color: #38bdf8; color: #38bdf8; }
+		.btn-ghost:hover { border-color: #1a73e8; color: #1a73e8; }
 
-		.section-alt { background: #f8fafc; padding: 4rem 0; }
+		.section-alt { background: #f8f9fa; padding: 4rem 0; }
 		.section-plain { padding: 4rem 0; }
 		.section-head { text-align: center; max-width: 680px; margin: 0 auto 2.75rem; }
 		.eyebrow {
-			color: #0284c7;
+			color: #1a73e8;
 			font-weight: 700;
 			font-size: 0.76rem;
 			text-transform: uppercase;
@@ -219,8 +220,8 @@ import { featuredSystems } from '../data/demos.js';
 			display: block;
 			margin-bottom: 0.4rem;
 		}
-		.section-head h2 { font-size: 1.9rem; color: #0f172a; margin-bottom: 0.7rem; }
-		.section-head p { color: #475569; }
+		.section-head h2 { font-size: 1.9rem; color: #202124; margin-bottom: 0.7rem; }
+		.section-head p { color: #5f6368; }
 
 		.layer-grid {
 			display: grid;
@@ -229,27 +230,27 @@ import { featuredSystems } from '../data/demos.js';
 		}
 		.layer-card {
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 10px;
 			padding: 1.6rem;
 		}
 		.layer-num {
 			font-size: 0.72rem;
 			font-weight: 800;
-			color: #2563eb;
-			background: #eff6ff;
+			color: #1a73e8;
+			background: #e8f0fe;
 			padding: 0.2rem 0.55rem;
 			border-radius: 4px;
 			display: inline-block;
 			margin-bottom: 0.7rem;
 		}
-		.layer-card h3 { font-size: 1.02rem; color: #0f172a; margin-bottom: 0.4rem; }
-		.layer-card p { font-size: 0.87rem; color: #64748b; }
+		.layer-card h3 { font-size: 1.02rem; color: #202124; margin-bottom: 0.4rem; }
+		.layer-card p { font-size: 0.87rem; color: #5f6368; }
 
 		.system-list { display: flex; flex-direction: column; gap: 1.25rem; max-width: 940px; margin: 0 auto; }
 		.system-card {
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 12px;
 			padding: 1.85rem 2rem;
 			scroll-margin-top: 100px;
@@ -258,45 +259,45 @@ import { featuredSystems } from '../data/demos.js';
 		.system-index {
 			font-size: 0.85rem;
 			font-weight: 800;
-			color: #94a3b8;
+			color: #80868b;
 			letter-spacing: 1px;
 		}
-		.system-head h3 { font-size: 1.2rem; color: #0f172a; }
+		.system-head h3 { font-size: 1.2rem; color: #202124; }
 		.system-industry {
 			font-size: 0.72rem;
 			font-weight: 700;
 			text-transform: uppercase;
 			letter-spacing: 0.8px;
-			color: #2563eb;
+			color: #1a73e8;
 		}
-		.system-summary { color: #475569; font-size: 0.92rem; margin-bottom: 1rem; }
+		.system-summary { color: #5f6368; font-size: 0.92rem; margin-bottom: 1rem; }
 		.outcome-list { list-style: none; display: grid; gap: 0.45rem; }
 		.outcome-list li {
 			position: relative;
 			padding-left: 1.4rem;
 			font-size: 0.88rem;
-			color: #334155;
+			color: #3c4043;
 		}
 		.outcome-list li::before {
 			content: '✓';
 			position: absolute;
 			left: 0;
-			color: #16a34a;
+			color: #1a73e8;
 			font-weight: 800;
 		}
 
-		.strip { background: #0f172a; color: #cbd5e1; padding: 2.5rem 0; }
+		.strip { background: #f8f9fa; color: #5f6368; padding: 2.5rem 0; border-top: 1px solid #dadce0; border-bottom: 1px solid #dadce0; }
 		.strip-inner {
 			display: grid;
 			grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
 			gap: 1.5rem;
 		}
-		.strip strong { display: block; color: #ffffff; font-size: 0.9rem; margin-bottom: 0.2rem; }
-		.strip span { font-size: 0.78rem; color: #94a3b8; }
+		.strip strong { display: block; color: #202124; font-size: 0.9rem; margin-bottom: 0.2rem; }
+		.strip span { font-size: 0.78rem; color: #80868b; }
 
 		.cta-section { padding: 3.5rem 0; }
 		.cta-box {
-			background: linear-gradient(120deg, #0f172a, #1e293b);
+			background: #202124;
 			color: #ffffff;
 			padding: 2.5rem;
 			border-radius: 14px;
@@ -307,7 +308,7 @@ import { featuredSystems } from '../data/demos.js';
 			flex-wrap: wrap;
 		}
 		.cta-box h2 { font-size: 1.6rem; margin-bottom: 0.35rem; }
-		.cta-box p { color: #cbd5e1; max-width: 520px; }
+		.cta-box p { color: #bdc1c6; max-width: 520px; }
 		.cta-btns { display: flex; gap: 0.75rem; flex-wrap: wrap; }
 		.btn-ghost-light {
 			border: 1px solid rgba(255, 255, 255, 0.3);
@@ -317,7 +318,7 @@ import { featuredSystems } from '../data/demos.js';
 			font-weight: 600;
 			font-size: 0.88rem;
 		}
-		.btn-ghost-light:hover { border-color: #38bdf8; color: #38bdf8; }
+		.btn-ghost-light:hover { border-color: #1a73e8; color: #1a73e8; }
 
 		@media (max-width: 640px) {
 			.system-card { padding: 1.4rem; }

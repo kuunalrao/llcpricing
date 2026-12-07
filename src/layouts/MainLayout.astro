@@ -1,9 +1,14 @@
 ---
+const LOGO_URL =
+	'https://autoworkflow.in/wp-content/uploads/al_opt_content/IMAGE/autoworkflow.in/wp-content/uploads/2025/08/419f6e98-5f14-475d-a929-1d1c391eece0_logo.png.bv.webp';
+const LOGO_ICON =
+	'https://autoworkflow.in/wp-content/uploads/2025/08/cropped-419f6e98-5f14-475d-a929-1d1c391eece0_logo-192x192.png';
+
 const {
 	title,
 	description,
 	seo,
-	image = '/social.png',
+	image = LOGO_URL,
 } = Astro.props;
 
 const pageTitle =
@@ -46,8 +51,13 @@ const organisationSchema = {
 		<title>{pageTitle}</title>
 		<meta name="description" content={pageDescription} />
 		<link rel="canonical" href={canonical} />
-		<link rel="icon" type="image/png" href="/favicon.png" />
+		<link rel="icon" type="image/png" href={LOGO_ICON} />
+		<link rel="apple-touch-icon" href={LOGO_ICON} />
+		<meta name="theme-color" content="#1a73e8" />
 		<meta name="generator" content={Astro.generator} />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
 
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="AUTOWORKFLOW LLC" />
@@ -65,18 +75,21 @@ const organisationSchema = {
 
 		<style is:global>
 			:root {
-				--bg-dark: #090d16;
-				--surface-dark: #111827;
-				--primary: #2563eb;
-				--primary-hover: #1d4ed8;
-				--accent: #0ea5e9;
-				--bg-light: #f8fafc;
-				--text-main: #0f172a;
-				--text-muted: #475569;
-				--border: #e2e8f0;
+				--bg-dark: #202124;
+				--surface-dark: #3c4043;
+				--primary: #1a73e8;
+				--primary-hover: #1967d2;
+				--accent: #188038;
+				--bg-light: #f8f9fa;
+				--text-main: #202124;
+				--text-muted: #5f6368;
+				--border: #dadce0;
 				--white: #ffffff;
-				--radius: 10px;
-				--transition: all 0.25s ease;
+				--blue-50: #e8f0fe;
+				--green: #188038;
+				--green-50: #e6f4ea;
+				--radius: 8px;
+				--transition: all 0.2s ease;
 			}
 
 			* {
@@ -87,10 +100,15 @@ const organisationSchema = {
 			}
 
 			body {
-				font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+				font-family: Roboto, 'Segoe UI', Helvetica, Arial, sans-serif;
 				color: var(--text-main);
 				background-color: var(--white);
 				line-height: 1.6;
+			}
+
+			h1, h2, h3, h4 {
+				font-weight: 500;
+				letter-spacing: -0.02em;
 			}
 
 			a {
@@ -119,11 +137,11 @@ const organisationSchema = {
 
 			/* Top bar */
 			.topbar {
-				background: var(--bg-dark);
-				color: #cbd5e1;
-				font-size: 0.82rem;
-				padding: 0.5rem 2rem;
-				border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+				background: #f8f9fa;
+				color: #5f6368;
+				font-size: 0.8rem;
+				padding: 0.45rem 2rem;
+				border-bottom: 1px solid var(--border);
 			}
 
 			.topbar-inner {
@@ -137,8 +155,8 @@ const organisationSchema = {
 			}
 
 			.topbar-badge {
-				color: #38bdf8;
-				font-weight: 600;
+				color: var(--green);
+				font-weight: 500;
 			}
 
 			/* Header */
@@ -164,6 +182,22 @@ const organisationSchema = {
 			.brand {
 				display: flex;
 				flex-direction: column;
+				gap: 2px;
+			}
+
+			.brand-logo {
+				height: 42px;
+				width: auto;
+				display: block;
+			}
+
+			.brand-fallback {
+				display: none;
+				flex-direction: column;
+			}
+
+			.brand-fallback.show {
+				display: flex;
 			}
 
 			.brand-title {
@@ -194,19 +228,25 @@ const organisationSchema = {
 			}
 
 			.nav-link {
-				font-size: 0.93rem;
-				font-weight: 600;
-				color: var(--text-main);
-				padding: 0.5rem 0;
+				font-size: 0.95rem;
+				font-weight: 400;
+				color: #3c4043;
+				padding: 0.45rem 0.85rem;
+				border-radius: 6px;
 				transition: var(--transition);
 				display: inline-flex;
 				align-items: center;
 				gap: 0.35rem;
 			}
 
-			.nav-link:hover,
+			.nav-link:hover {
+				background: #f1f3f4;
+				color: var(--text-main);
+			}
+
 			.nav-link.active {
-				color: var(--primary);
+				background: #1f1f1f;
+				color: #ffffff;
 			}
 
 			.dropdown {
@@ -221,7 +261,7 @@ const organisationSchema = {
 				background: var(--white);
 				border: 1px solid var(--border);
 				border-radius: var(--radius);
-				box-shadow: 0 18px 35px rgba(15, 23, 42, 0.12);
+				box-shadow: 0 18px 35px rgba(11, 33, 24, 0.12);
 				padding: 0.5rem;
 				list-style: none;
 				opacity: 0;
@@ -255,10 +295,10 @@ const organisationSchema = {
 			.btn-primary {
 				background: var(--primary);
 				color: var(--white) !important;
-				padding: 0.65rem 1.35rem;
-				border-radius: 7px;
-				font-weight: 600;
-				font-size: 0.9rem;
+				padding: 0.7rem 1.35rem;
+				border-radius: 4px;
+				font-weight: 500;
+				font-size: 0.92rem;
 				border: none;
 				cursor: pointer;
 				display: inline-block;
@@ -267,7 +307,7 @@ const organisationSchema = {
 
 			.btn-primary:hover {
 				background: var(--primary-hover);
-				transform: translateY(-1px);
+				box-shadow: 0 1px 2px rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
 			}
 
 			.container {
@@ -287,10 +327,11 @@ const organisationSchema = {
 
 			/* Footer */
 			footer {
-				background: var(--bg-dark);
-				color: #94a3b8;
-				padding: 4rem 2rem 1.5rem;
+				background: #f8f9fa;
+				color: #5f6368;
+				padding: 3.5rem 2rem 1.5rem;
 				font-size: 0.9rem;
+				border-top: 1px solid var(--border);
 			}
 
 			.footer-grid {
@@ -302,8 +343,9 @@ const organisationSchema = {
 			}
 
 			.footer-grid h4 {
-				color: var(--white);
-				font-size: 1rem;
+				color: var(--text-main);
+				font-size: 0.95rem;
+				font-weight: 500;
 				margin-bottom: 1rem;
 			}
 
@@ -316,14 +358,14 @@ const organisationSchema = {
 			}
 
 			.footer-grid a:hover {
-				color: #38bdf8;
+				color: var(--primary);
 			}
 
 			.footer-bottom {
 				max-width: 1240px;
 				margin: 0 auto;
 				padding-top: 1.5rem;
-				border-top: 1px solid rgba(255, 255, 255, 0.08);
+				border-top: 1px solid var(--border);
 				display: flex;
 				justify-content: space-between;
 				flex-wrap: wrap;
@@ -381,8 +423,20 @@ const organisationSchema = {
 		<header>
 			<div class="nav-container">
 				<a href="/" class="brand" aria-label="AUTOWORKFLOW home">
-					<span class="brand-title">AUTO<span>WORKFLOW</span></span>
-					<span class="brand-sub">Fractional MIS &amp; Automation</span>
+					<img
+						src={LOGO_URL}
+						alt="AUTOWORKFLOW — Fractional MIS & Automation"
+						class="brand-logo"
+						id="brandLogo"
+						width="1561"
+						height="532"
+						loading="eager"
+						decoding="async"
+					/>
+					<span class="brand-fallback" id="brandFallback">
+						<span class="brand-title">AUTO<span>WORKFLOW</span></span>
+						<span class="brand-sub">Fractional MIS &amp; Automation</span>
+					</span>
 				</a>
 
 				<button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
@@ -393,17 +447,17 @@ const organisationSchema = {
 					<li><a href="/" class={`nav-link ${currentPath === '/' ? 'active' : ''}`}>Home</a></li>
 					<li>
 						<a href="/demo-links" class={`nav-link ${currentPath === '/demo-links' ? 'active' : ''}`}>
-							Demo Library
+							Demo Links
 						</a>
 					</li>
 					<li>
 						<a href="/pricing-model" class={`nav-link ${currentPath === '/pricing-model' ? 'active' : ''}`}>
-							Pricing
+							Pricing Model
 						</a>
 					</li>
 					<li class="dropdown">
 						<a href="/appsheet-demo" class={`nav-link ${isDemoSection ? 'active' : ''}`}>
-							Inside a Build <span aria-hidden="true">&#9662;</span>
+							AppSheet Demo <span aria-hidden="true">&#9662;</span>
 						</a>
 						<ul class="dropdown-menu">
 							<li><a href="/appsheet-demo">What we build</a></li>
@@ -474,6 +528,13 @@ const organisationSchema = {
 			btn?.addEventListener('click', () => {
 				const open = list?.classList.toggle('open');
 				btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+			});
+
+			const logo = document.getElementById('brandLogo');
+			const fallback = document.getElementById('brandFallback');
+			logo?.addEventListener('error', () => {
+				logo.style.display = 'none';
+				fallback?.classList.add('show');
 			});
 		</script>
 	</body>

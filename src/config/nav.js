@@ -4,15 +4,15 @@ export const nav = [
 		slug: '/',
 	},
 	{
-		title: 'Demo Library',
+		title: 'Demo Links',
 		slug: '/demo-links',
 	},
 	{
-		title: 'Pricing',
+		title: 'Pricing Model',
 		slug: '/pricing-model',
 	},
 	{
-		title: 'Inside a Build',
+		title: 'AppSheet Demo',
 		slug: '/appsheet-demo',
 	},
 ];

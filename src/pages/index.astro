@@ -1,4 +1,4 @@
----
+﻿---
 import MainLayout from '../layouts/MainLayout.astro';
 import { featuredSystems } from '../data/demos.js';
 ---
@@ -10,76 +10,40 @@ import { featuredSystems } from '../data/demos.js';
 			'A dedicated fractional MIS and automation department for growing businesses. Custom Google Workspace, AppSheet and web-app systems with zero per-user licence fees. US LLC, USD invoicing.',
 	}}
 >
-	<!-- Hero -->
 	<section class="hero">
-		<div class="container hero-grid">
-			<div class="hero-content">
-				<span class="badge-pill">AUTOWORKFLOW LLC · Wyoming, USA</span>
-				<h1>A fractional MIS department — without the $10k&#8209;a&#8209;month hire.</h1>
-				<p class="hero-sub">
-					We design, build and run your operational systems: CRM, production, purchase, inventory, HR and
-					receivables. One dedicated team, month to month, building on the Google Workspace you already pay for.
-				</p>
-				<div class="hero-actions">
-					<a href="/pricing-model" class="btn-primary">See pricing &rarr;</a>
-					<a href="/demo-links" class="btn-outline">Explore 16 sample builds</a>
-				</div>
-				<div class="hero-metrics">
-					<div>
-						<strong>$0</strong>
-						<span>Per-user software fees</span>
-					</div>
-					<div>
-						<strong>1–4 wks</strong>
-						<span>Per module, typical</span>
-					</div>
-					<div>
-						<strong>500+</strong>
-						<span>Staff per deployment</span>
-					</div>
-					<div>
-						<strong>24 hr</strong>
-						<span>Support SLA</span>
-					</div>
-				</div>
+		<div class="container hero-in">
+			<span class="hero-tag">
+				<span class="pulse"></span>
+				100% Google Workspace
+				<span class="live-label">US &amp; international businesses</span>
+			</span>
+			<h1>The better way to <b>see your business running.</b></h1>
+			<p class="hero-sub">
+				We work the way an in-house MIS hire would: design the tools, build them, and stay to run them.
+				CRM, production, purchase, inventory, HR and receivables — one module at a time, inside the Google
+				Workspace you already use.
+			</p>
+			<div class="hero-actions">
+				<a href="/pricing-model" class="btn-primary">See pricing</a>
+				<a href="/demo-links" class="btn-secondary">Explore sample builds</a>
 			</div>
-
-			<div class="preview-card">
-				<div class="preview-header">
-					<span class="dot red"></span>
-					<span class="dot yellow"></span>
-					<span class="dot green"></span>
-					<span class="preview-title">A system we run today</span>
+			<p class="scope-line">We do not do accounts, tax filings, audits, or payment gateway setup.</p>
+			<div class="hero-metrics">
+				<div>
+					<strong>$1,999</strong>
+					<span>Every month plan</span>
 				</div>
-				<div class="preview-body">
-					<div class="preview-row">
-						<div>
-							<strong>Delegate</strong>
-							<span>Task assigned with owner and due date</span>
-						</div>
-						<span class="tag done">Done</span>
-					</div>
-					<div class="preview-row">
-						<div>
-							<strong>Approve</strong>
-							<span>Purchase request above $500 &rarr; owner</span>
-						</div>
-						<span class="tag wait">Pending</span>
-					</div>
-					<div class="preview-row">
-						<div>
-							<strong>Alert</strong>
-							<span>Stage overdue by 2 days &rarr; WhatsApp</span>
-						</div>
-						<span class="tag alert">Escalated</span>
-					</div>
-					<div class="preview-row">
-						<div>
-							<strong>Report</strong>
-							<span>Daily 8 am owner digest, auto-generated</span>
-						</div>
-						<span class="tag done">Sent</span>
-					</div>
+				<div>
+					<strong>$2,999</strong>
+					<span>Single module</span>
+				</div>
+				<div>
+					<strong>$0</strong>
+					<span>Per-user licence</span>
+				</div>
+				<div>
+					<strong>1–4 wks</strong>
+					<span>Per module</span>
 				</div>
 			</div>
 		</div>
@@ -150,7 +114,8 @@ import { featuredSystems } from '../data/demos.js';
 				<h2>Most tools charge you again for every employee.</h2>
 				<p>
 					A 100-person team on a typical automation platform pays per seat, every month, forever. We build on
-					Google Workspace and a custom app layer, so adding a user does not add a licence.
+					Google Workspace, so adding a user does not add a licence. Receivables follow-up is included.
+					Bookkeeping, tax and payment gateways are not — that stays with your accountant.
 				</p>
 				<ul class="check-list">
 					<li>No per-seat fees, no upgrade tiers</li>
@@ -242,7 +207,10 @@ import { featuredSystems } from '../data/demos.js';
 			<div class="section-head">
 				<span class="eyebrow">Pricing</span>
 				<h2>Two ways to start</h2>
-				<p>Most clients begin with one module and move to the monthly plan in month two.</p>
+				<p>
+					One module is $2,999. The monthly plan is $1,999 and keeps building every system the business needs.
+					That is why most clients take Every Month.
+				</p>
 			</div>
 			<div class="teaser-grid">
 				<div class="teaser-card featured">
@@ -281,85 +249,109 @@ import { featuredSystems } from '../data/demos.js';
 
 	<style>
 		.hero {
-			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 65%);
-			color: #ffffff;
-			padding: 5rem 0;
+			background:
+				radial-gradient(800px 360px at 85% -20%, rgba(232, 240, 254, 0.95), transparent 60%),
+				radial-gradient(640px 320px at 10% 0%, rgba(230, 244, 234, 0.85), transparent 55%),
+				#fff;
+			color: #202124;
+			padding: 5.5rem 0 3.5rem;
+			text-align: center;
 		}
-		.hero-grid {
-			display: grid;
-			grid-template-columns: 1.15fr 0.85fr;
-			gap: 3rem;
+		.hero-in { max-width: 820px; margin: 0 auto; }
+		.hero-tag {
+			display: inline-flex;
 			align-items: center;
-		}
-		.badge-pill {
-			display: inline-block;
-			background: rgba(56, 189, 248, 0.14);
-			color: #38bdf8;
-			border: 1px solid rgba(56, 189, 248, 0.35);
-			padding: 0.35rem 0.9rem;
+			gap: 0.45rem;
+			background: #e8f0fe;
+			color: #1a73e8;
+			padding: 0.4rem 0.85rem 0.4rem 0.7rem;
 			border-radius: 999px;
-			font-size: 0.78rem;
-			font-weight: 700;
-			letter-spacing: 0.5px;
-			margin-bottom: 1.25rem;
+			font-size: 0.8rem;
+			font-weight: 500;
+			margin-bottom: 1.4rem;
+		}
+		.pulse {
+			width: 8px;
+			height: 8px;
+			border-radius: 50%;
+			background: #188038;
+		}
+		.live-label {
+			color: #3c4043;
+			font-weight: 400;
+			padding-left: 0.55rem;
+			border-left: 1px solid #dadce0;
 		}
 		.hero h1 {
-			font-size: clamp(2rem, 3.6vw, 3rem);
-			line-height: 1.15;
-			margin-bottom: 1.25rem;
-			letter-spacing: -0.02em;
+			font-size: clamp(2.2rem, 5vw, 3.4rem);
+			line-height: 1.12;
+			margin-bottom: 1.1rem;
+			letter-spacing: -0.03em;
+			font-weight: 400;
+			color: #202124;
+		}
+		.hero h1 b {
+			font-weight: 700;
+			background: linear-gradient(90deg, #4285f4, #34a853 40%, #f9ab00 75%, #ea4335);
+			-webkit-background-clip: text;
+			background-clip: text;
+			color: transparent;
 		}
 		.hero-sub {
-			color: #cbd5e1;
+			color: #5f6368;
 			font-size: 1.05rem;
-			margin-bottom: 2rem;
-			max-width: 560px;
+			margin: 0 auto 1.75rem;
+			max-width: 640px;
 		}
 		.hero-actions {
 			display: flex;
-			gap: 1rem;
+			gap: 0.75rem;
 			flex-wrap: wrap;
-			margin-bottom: 2.5rem;
+			justify-content: center;
+			margin-bottom: 0.9rem;
 		}
-		.btn-outline {
-			border: 1px solid rgba(255, 255, 255, 0.3);
-			color: #ffffff;
-			padding: 0.65rem 1.35rem;
-			border-radius: 7px;
-			font-weight: 600;
-			font-size: 0.9rem;
-			transition: 0.2s;
+		.btn-secondary {
+			border: 1px solid #dadce0;
+			color: #1a73e8;
+			background: #fff;
+			padding: 0.7rem 1.35rem;
+			border-radius: 4px;
+			font-weight: 500;
+			font-size: 0.92rem;
 		}
-		.btn-outline:hover {
-			border-color: #38bdf8;
-			color: #38bdf8;
+		.btn-secondary:hover { background: #f6faff; border-color: #d2e3fc; }
+		.scope-line {
+			font-size: 0.84rem;
+			color: #80868b;
+			margin-bottom: 1.75rem;
 		}
 		.hero-metrics {
 			display: flex;
 			gap: 2rem;
 			flex-wrap: wrap;
-			padding-top: 1.5rem;
-			border-top: 1px solid rgba(255, 255, 255, 0.12);
+			justify-content: center;
+			padding-top: 1.4rem;
+			border-top: 1px solid #e8eaed;
 		}
 		.hero-metrics strong {
 			display: block;
-			font-size: 1.3rem;
-			color: #38bdf8;
+			font-size: 1.25rem;
+			color: #202124;
 		}
 		.hero-metrics span {
-			font-size: 0.8rem;
-			color: #94a3b8;
+			font-size: 0.78rem;
+			color: #5f6368;
 		}
 
 		.preview-card {
-			background: #1e293b;
+			background: #3c4043;
 			border: 1px solid rgba(255, 255, 255, 0.12);
 			border-radius: 12px;
 			overflow: hidden;
 			box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
 		}
 		.preview-header {
-			background: #0f172a;
+			background: #202124;
 			padding: 0.8rem 1.1rem;
 			display: flex;
 			align-items: center;
@@ -371,13 +363,13 @@ import { featuredSystems } from '../data/demos.js';
 			height: 9px;
 			border-radius: 50%;
 		}
-		.dot.red { background: #ef4444; }
-		.dot.yellow { background: #f59e0b; }
-		.dot.green { background: #22c55e; }
+		.dot.red { background: #D3473B; }
+		.dot.yellow { background: #F3B404; }
+		.dot.green { background: #1CB86B; }
 		.preview-title {
 			margin-left: 0.5rem;
 			font-size: 0.78rem;
-			color: #94a3b8;
+			color: #80868b;
 			font-weight: 600;
 		}
 		.preview-body {
@@ -392,18 +384,18 @@ import { featuredSystems } from '../data/demos.js';
 			align-items: center;
 			gap: 1rem;
 			padding: 0.75rem 0.9rem;
-			background: rgba(15, 23, 42, 0.65);
+			background: rgba(11, 33, 24, 0.65);
 			border: 1px solid rgba(255, 255, 255, 0.07);
 			border-radius: 8px;
 		}
 		.preview-row strong {
 			display: block;
 			font-size: 0.88rem;
-			color: #f8fafc;
+			color: #f8f9fa;
 		}
 		.preview-row span {
 			font-size: 0.76rem;
-			color: #94a3b8;
+			color: #80868b;
 		}
 		.preview-row .tag {
 			font-size: 0.68rem;
@@ -412,13 +404,13 @@ import { featuredSystems } from '../data/demos.js';
 			border-radius: 5px;
 			white-space: nowrap;
 		}
-		.tag.done { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
-		.tag.wait { background: rgba(245, 158, 11, 0.16); color: #fbbf24; }
-		.tag.alert { background: rgba(239, 68, 68, 0.16); color: #f87171; }
+		.tag.done { background: rgba(28, 184, 107, 0.16); color: #188038; }
+		.tag.wait { background: rgba(243, 180, 4, 0.16); color: #F7C63F; }
+		.tag.alert { background: rgba(211, 71, 59, 0.16); color: #E8796F; }
 
 		.trust-strip {
 			background: #ffffff;
-			border-bottom: 1px solid #e2e8f0;
+			border-bottom: 1px solid #dadce0;
 		}
 		.trust-inner {
 			display: flex;
@@ -429,10 +421,10 @@ import { featuredSystems } from '../data/demos.js';
 			padding-bottom: 1rem;
 			font-size: 0.82rem;
 			font-weight: 600;
-			color: #475569;
+			color: #5f6368;
 		}
 
-		.section-alt { background: #f8fafc; padding: 4.5rem 0; }
+		.section-alt { background: #f8f9fa; padding: 4.5rem 0; }
 		.section-plain { padding: 4.5rem 0; }
 		.section-head {
 			text-align: center;
@@ -440,7 +432,7 @@ import { featuredSystems } from '../data/demos.js';
 			margin: 0 auto 3rem;
 		}
 		.eyebrow {
-			color: #0284c7;
+			color: #1a73e8;
 			font-weight: 700;
 			font-size: 0.78rem;
 			text-transform: uppercase;
@@ -450,10 +442,10 @@ import { featuredSystems } from '../data/demos.js';
 		}
 		.section-head h2 {
 			font-size: 2rem;
-			color: #0f172a;
+			color: #202124;
 			margin-bottom: 0.75rem;
 		}
-		.section-head p { color: #475569; }
+		.section-head p { color: #5f6368; }
 
 		.cards-grid {
 			display: grid;
@@ -462,21 +454,21 @@ import { featuredSystems } from '../data/demos.js';
 		}
 		.feature-card {
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 10px;
 			padding: 1.75rem;
 		}
 		.feature-card h3 {
 			font-size: 1.08rem;
-			color: #0f172a;
+			color: #202124;
 			margin-bottom: 0.5rem;
 		}
-		.feature-card p { color: #475569; font-size: 0.9rem; }
+		.feature-card p { color: #5f6368; font-size: 0.9rem; }
 		.icon-box {
 			width: 40px;
 			height: 40px;
-			background: #e0f2fe;
-			color: #0284c7;
+			background: #e8f0fe;
+			color: #1a73e8;
 			border-radius: 8px;
 			display: flex;
 			align-items: center;
@@ -493,54 +485,54 @@ import { featuredSystems } from '../data/demos.js';
 			align-items: center;
 		}
 		.split h2 { font-size: 1.9rem; margin-bottom: 1rem; }
-		.split p { color: #475569; margin-bottom: 1.25rem; }
+		.split p { color: #5f6368; margin-bottom: 1.25rem; }
 		.check-list { list-style: none; }
 		.check-list li {
 			position: relative;
 			padding-left: 1.6rem;
 			margin-bottom: 0.6rem;
-			color: #334155;
+			color: #3c4043;
 			font-size: 0.92rem;
 		}
 		.check-list li::before {
 			content: '✓';
 			position: absolute;
 			left: 0;
-			color: #16a34a;
+			color: #1a73e8;
 			font-weight: 800;
 		}
 		.compare-card {
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 12px;
 			padding: 1.5rem;
-			box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+			box-shadow: 0 12px 30px rgba(11, 33, 24, 0.06);
 		}
 		.compare-row {
 			display: flex;
 			justify-content: space-between;
 			gap: 1rem;
 			padding: 0.7rem 0;
-			border-bottom: 1px solid #f1f5f9;
+			border-bottom: 1px solid #f1f3f4;
 			font-size: 0.88rem;
 		}
 		.compare-row.head {
 			font-weight: 700;
-			color: #0f172a;
+			color: #202124;
 			font-size: 0.8rem;
 			text-transform: uppercase;
 			letter-spacing: 0.6px;
 		}
 		.compare-row.highlight {
 			font-weight: 700;
-			color: #1d4ed8;
+			color: #1967d2;
 			border-bottom: none;
 		}
-		.muted { color: #64748b; }
+		.muted { color: #5f6368; }
 		.compare-note {
 			margin-top: 0.75rem;
 			font-size: 0.75rem;
-			color: #94a3b8;
+			color: #80868b;
 		}
 
 		.system-list {
@@ -557,26 +549,26 @@ import { featuredSystems } from '../data/demos.js';
 			gap: 1rem;
 			padding: 1rem 1.25rem;
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 9px;
 			transition: 0.2s;
 		}
 		.system-row:hover {
-			border-color: #bfdbfe;
+			border-color: #d2e3fc;
 			transform: translateX(4px);
 		}
 		.system-row strong {
 			display: block;
 			font-size: 0.95rem;
-			color: #0f172a;
+			color: #202124;
 		}
 		.system-row span {
 			font-size: 0.85rem;
-			color: #64748b;
+			color: #5f6368;
 		}
 		.system-row .tag {
-			background: #eff6ff;
-			color: #2563eb;
+			background: #e8f0fe;
+			color: #1a73e8;
 			font-size: 0.72rem;
 			font-weight: 700;
 			padding: 0.25rem 0.6rem;
@@ -593,14 +585,14 @@ import { featuredSystems } from '../data/demos.js';
 			display: inline-block;
 			font-weight: 800;
 			font-size: 0.8rem;
-			color: #2563eb;
-			background: #eff6ff;
+			color: #1a73e8;
+			background: #e8f0fe;
 			padding: 0.25rem 0.6rem;
 			border-radius: 6px;
 			margin-bottom: 0.7rem;
 		}
-		.step h4 { color: #0f172a; font-size: 1.05rem; margin-bottom: 0.35rem; }
-		.step p { color: #64748b; font-size: 0.88rem; }
+		.step h4 { color: #202124; font-size: 1.05rem; margin-bottom: 0.35rem; }
+		.step p { color: #5f6368; font-size: 0.88rem; }
 
 		.teaser-grid {
 			display: grid;
@@ -611,36 +603,36 @@ import { featuredSystems } from '../data/demos.js';
 		}
 		.teaser-card {
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 12px;
 			padding: 1.85rem;
 		}
 		.teaser-card.featured {
-			border: 2px solid #2563eb;
-			box-shadow: 0 15px 30px rgba(37, 99, 235, 0.12);
+			border: 2px solid #1a73e8;
+			box-shadow: 0 15px 30px rgba(26, 115, 232, 0.12);
 		}
 		.teaser-card h3 { font-size: 1.25rem; margin-bottom: 0.35rem; }
-		.teaser-card p { color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem; }
+		.teaser-card p { color: #5f6368; font-size: 0.9rem; margin-bottom: 1.5rem; }
 		.tier-badge {
 			display: inline-block;
 			font-size: 0.7rem;
 			font-weight: 700;
 			text-transform: uppercase;
 			letter-spacing: 1px;
-			color: #475569;
-			background: #f1f5f9;
+			color: #5f6368;
+			background: #f1f3f4;
 			padding: 0.2rem 0.6rem;
 			border-radius: 4px;
 			margin-bottom: 0.75rem;
 		}
 		.price-box { display: flex; align-items: baseline; gap: 0.15rem; margin-bottom: 0.75rem; }
-		.currency { font-size: 1.2rem; font-weight: 700; color: #0f172a; }
-		.amount { font-size: 2.2rem; font-weight: 800; color: #0f172a; line-height: 1; }
-		.period { font-size: 0.85rem; color: #64748b; margin-left: 0.2rem; }
+		.currency { font-size: 1.2rem; font-weight: 700; color: #202124; }
+		.amount { font-size: 2.2rem; font-weight: 800; color: #202124; line-height: 1; }
+		.period { font-size: 0.85rem; color: #5f6368; margin-left: 0.2rem; }
 
 		.cta-section { padding: 4rem 0; }
 		.cta-box {
-			background: linear-gradient(120deg, #0f172a, #1e293b);
+			background: #202124;
 			color: #ffffff;
 			padding: 2.75rem;
 			border-radius: 14px;
@@ -651,18 +643,18 @@ import { featuredSystems } from '../data/demos.js';
 			flex-wrap: wrap;
 		}
 		.cta-box h2 { font-size: 1.7rem; margin-bottom: 0.4rem; }
-		.cta-box p { color: #cbd5e1; }
+		.cta-box p { color: #bdc1c6; }
 		.cta-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
 		.btn-light {
 			background: #ffffff;
-			color: #0f172a;
+			color: #202124;
 			padding: 0.65rem 1.35rem;
 			border-radius: 7px;
 			font-weight: 700;
 			font-size: 0.9rem;
 			transition: 0.2s;
 		}
-		.btn-light:hover { background: #e2e8f0; }
+		.btn-light:hover { background: #dadce0; }
 
 		@media (max-width: 900px) {
 			.hero-grid,

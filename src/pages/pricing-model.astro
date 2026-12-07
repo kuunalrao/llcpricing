@@ -1,630 +1,532 @@
----
+﻿---
 import MainLayout from '../layouts/MainLayout.astro';
 ---
 
 <MainLayout
 	seo={{
-		title: 'Pricing — AUTOWORKFLOW LLC | Fractional MIS from $1,999/month',
+		title: 'Pricing Model — AUTOWORKFLOW LLC | $1,999/month Fractional MIS',
 		description:
-			'Transparent USD pricing for a fractional MIS partnership: $1,999/month for a dedicated team, $2,999 for a single module build, $599/month AMC after handover. Founding client rates available.',
+			'International USD pricing for AUTOWORKFLOW LLC. Every Month plan $1,999, single module $2,999, AMC $599. We build operational MIS systems. We do not do accounts or payment gateways.',
 	}}
 >
-	<div class="page-banner">
+	<section class="pricing-page">
 		<div class="container">
-			<span class="banner-tag">USD pricing · US &amp; international clients</span>
-			<h1>Pricing that replaces a hire, not a tool subscription.</h1>
-			<p>
-				One monthly fee covers your whole operational systems team — modules, dashboards, alerts, training and
-				daily support. No per-user licences, no hourly billing.
-			</p>
-			<div class="banner-chips">
-				<span>Month-to-month</span>
-				<span>USD invoicing</span>
-				<span>30-day notice</span>
-			</div>
-		</div>
-	</div>
-
-	<section class="pricing-section">
-		<div class="container">
-			<!-- Founding offer -->
-			<div class="founding">
-				<div>
-					<span class="founding-tag">Founding client programme</span>
-					<h3>We are onboarding our first five international clients.</h3>
-					<p>Two ways to start, both limited to the first five signed engagements.</p>
+			<div class="hero">
+				<div class="trust-pill">
+					<span class="dot"></span>
+					USD pricing · US &amp; international clients
 				</div>
-				<div class="founding-options">
-					<div>
-						<strong>Option A</strong>
-						<span><b>$1,499/mo</b> locked for 12 months</span>
-					</div>
-					<div>
-						<strong>Option B</strong>
-						<span><b>$999</b> first month, then standard rate</span>
-					</div>
-				</div>
-			</div>
-
-			<!-- Plans -->
-			<div class="pricing-grid">
-				<!-- Monthly -->
-				<div class="price-card featured">
-					<div class="popular-ribbon">Most popular</div>
-					<div class="plan-header">
-						<span class="tier-badge gold">Monthly retainer</span>
-						<h3>Fractional MIS Team</h3>
-						<p class="plan-desc">
-							Your dedicated systems team. We build every module your business needs, one after another,
-							and run them day to day.
-						</p>
-						<div class="price-box">
-							<span class="currency">$</span>
-							<span class="amount">1,999</span>
-							<span class="period">/ month</span>
-						</div>
-						<p class="price-note">Month-to-month. Cancel with 30 days' notice.</p>
-					</div>
-					<ul class="feature-list">
-						<li>All operational modules, built one after another (CRM, production, purchase, inventory, HR, receivables)</li>
-						<li>Custom mobile app + desktop web view on your Google Workspace</li>
-						<li>Looker Studio executive dashboards</li>
-						<li>WhatsApp and email alerts, approvals and escalations</li>
-						<li>Daily query resolution, training and SOPs as each module ships</li>
-						<li>24-business-hour support SLA</li>
-						<li><b>$0 per-user licence fees</b> — staff count does not change the price</li>
-					</ul>
-					<a href="mailto:info@autoworkflow.in?subject=Inquiry%20-%20Fractional%20MIS%20monthly%20plan" class="btn-primary">Start with a discovery call</a>
-				</div>
-
-				<!-- Single module -->
-				<div class="price-card">
-					<div class="plan-header">
-						<span class="tier-badge">One-time</span>
-						<h3>Single Module Build</h3>
-						<p class="plan-desc">
-							One system, built and handed over. Ideal if you need a specific module live before committing
-							to a monthly partnership.
-						</p>
-						<div class="price-box">
-							<span class="currency">$</span>
-							<span class="amount">2,999</span>
-							<span class="period">one-time</span>
-						</div>
-						<p class="price-note">Fixed scope, fixed fee.</p>
-					</div>
-					<ul class="feature-list">
-						<li>One core module — for example CRM, inventory or HR/attendance</li>
-						<li>Google Sheets data model + app interface, built and tested</li>
-						<li>Mobile and desktop views, roles and permissions</li>
-						<li>Dashboards and alert rules for that module</li>
-						<li>Team training, written SOP and handover session</li>
-						<li>30 days of post-launch support</li>
-						<li>Upgrade to the monthly plan any time and keep what we built</li>
-					</ul>
-					<a href="mailto:info@autoworkflow.in?subject=Inquiry%20-%20Single%20Module%20Build" class="btn-outline">Request a scope</a>
-				</div>
-
-				<!-- AMC -->
-				<div class="price-card">
-					<div class="plan-header">
-						<span class="tier-badge">After handover</span>
-						<h3>System Care (AMC)</h3>
-						<p class="plan-desc">
-							For clients whose systems are fully built and running. Maintenance only, without the build
-							capacity of the monthly plan.
-						</p>
-						<div class="price-box">
-							<span class="currency">$</span>
-							<span class="amount">599</span>
-							<span class="period">/ month</span>
-						</div>
-						<p class="price-note">Available after 10–12 months of build-out.</p>
-					</div>
-					<ul class="feature-list">
-						<li>Uptime and integration health monitoring</li>
-						<li>WhatsApp API and Google sync checks</li>
-						<li>Security patches and minor bug fixes</li>
-						<li>Up to two small workflow adjustments per month</li>
-						<li>Monthly system health report</li>
-						<li>Priority response within one business day</li>
-					</ul>
-					<a href="mailto:info@autoworkflow.in?subject=Inquiry%20-%20System%20Care%20AMC" class="btn-outline">Discuss AMC</a>
-				</div>
-			</div>
-
-			<!-- Included panel -->
-			<div class="included">
-				<h2>What the monthly partnership includes</h2>
-				<div class="included-grid">
-					<div>
-						<h4>1. Workspace foundation</h4>
-						<p>Shared drives, roles and permissions, form-based data capture — set up so your team cannot break it.</p>
-					</div>
-					<div>
-						<h4>2. Operational apps</h4>
-						<p>AppSheet and custom web apps for CRM, production, purchase, inventory and HR, on one data model.</p>
-					</div>
-					<div>
-						<h4>3. Executive reporting</h4>
-						<p>Looker Studio dashboards for the owner: sales, operations, receivables, staff performance.</p>
-					</div>
-					<div>
-						<h4>4. Alerts &amp; approvals</h4>
-						<p>WhatsApp and email triggers for reminders, escalations and multi-level approvals.</p>
-					</div>
-					<div>
-						<h4>5. Process systemisation</h4>
-						<p>KRA/KPI tracking, recurring checklists and written SOPs for every department we cover.</p>
-					</div>
-					<div>
-						<h4>6. Support &amp; training</h4>
-						<p>Daily query resolution, staff onboarding and 24-business-hour response SLA.</p>
-					</div>
-				</div>
-			</div>
-
-			<!-- Exclusions -->
-			<div class="exclusions">
-				<h3>Not included in any plan</h3>
-				<ul>
-					<li>Payment gateway integrations and merchant account setup</li>
-					<li>Bookkeeping, accounting books, tax filing and statutory audits</li>
-					<li>Third-party software licences and subscription costs</li>
-					<li>Hardware, devices and network infrastructure</li>
-				</ul>
+				<h1>AUTOWORKFLOW LLC — <span>Pricing</span></h1>
 				<p>
-					We build and run your operational systems. We are not your accountant, your payment processor or your
-					IT hardware vendor.
+					Same way of working as our India engagements: one dedicated MIS team, modules built one after another.
+					Most clients stay on the monthly plan. A single module is there when you only need one system.
 				</p>
 			</div>
 
-			<!-- Comparison -->
-			<div class="compare">
-				<h2>Why clients choose this over the alternatives</h2>
-				<div class="compare-table">
-					<div class="compare-row head">
-						<span></span>
-						<span>Traditional agency</span>
-						<span>Per-seat SaaS</span>
-						<span class="ours">AUTOWORKFLOW</span>
+			<div class="stats">
+				<div class="stat blue">
+					<strong>1–4 wks</strong>
+					<span>Per module</span>
+				</div>
+				<div class="stat green">
+					<strong>$0</strong>
+					<span>Per-user licence</span>
+				</div>
+				<div class="stat yellow">
+					<strong>24 hr</strong>
+					<span>Support SLA</span>
+				</div>
+				<div class="stat red">
+					<strong>30 day</strong>
+					<span>Notice to cancel</span>
+				</div>
+			</div>
+
+			<div class="founding">
+				<strong>Founding clients.</strong>
+				The public rate is $1,999/month. The first five international clients can lock
+				<b>$1,499/month</b> for twelve months, or start month one at <b>$999</b> and continue at the public rate.
+			</div>
+
+			<div class="cards">
+				<article class="card blue">
+					<div class="pill">Single module</div>
+					<div class="price">
+						<span class="amount">$2,999</span>
+						<span class="unit">one-time</span>
 					</div>
-					<div class="compare-row">
-						<span>Monthly cost</span>
-						<span class="muted">$5,000 – $15,000</span>
-						<span class="muted">$500 – $2,000+ seats</span>
-						<span class="ours">$1,999 flat</span>
+					<p class="who">For a business that needs one specific system — a CRM, inventory, HR, or production tracker — and nothing else yet.</p>
+					<ul>
+						<li>One module, designed around your process</li>
+						<li>Delivery in 1 to 4 weeks, depending on complexity</li>
+						<li>Google Workspace data model, app, roles and alerts</li>
+						<li>Team training, SOP and handover</li>
+						<li>30 days of post-launch support</li>
+						<li>Optional AMC at $599/month after handover</li>
+					</ul>
+					<a class="btn outline" href="mailto:info@autoworkflow.in?subject=Single%20module%20%E2%80%94%20AUTOWORKFLOW%20LLC">Get started</a>
+				</article>
+
+				<article class="card featured">
+					<div class="ribbon">Recommended · Best value</div>
+					<div class="pill">Every month</div>
+					<div class="price">
+						<span class="amount">$1,999</span>
+						<span class="unit">/ month</span>
 					</div>
-					<div class="compare-row">
-						<span>Per-user fees</span>
-						<span class="muted">Project-based</span>
-						<span class="muted">Per seat, per month</span>
-						<span class="ours">$0</span>
+					<p class="who">For a business that wants an MIS team on the payroll of the work, not of a salary. This is the plan we lead with.</p>
+					<ul>
+						<li>We build every tracking tool the business needs, one module at a time</li>
+						<li>CRM, production, purchase, inventory, HR, KRA/KPI, receivables follow-up</li>
+						<li>Each module takes 1 to 4 weeks. The months it takes are the months you are on the plan</li>
+						<li>Daily queries, staff training and live tweaks — the way an in-house MIS hire works</li>
+						<li>WhatsApp alerts, approvals and Looker Studio dashboards</li>
+						<li>Month to month. After the system is built (typically 10–12 months), move to AMC</li>
+					</ul>
+					<a class="btn solid" href="mailto:info@autoworkflow.in?subject=Every%20month%20plan%20%E2%80%94%20AUTOWORKFLOW%20LLC">Start retainer</a>
+				</article>
+
+				<article class="card green">
+					<div class="pill">System care · AMC</div>
+					<div class="price">
+						<span class="amount">$599</span>
+						<span class="unit">/ month</span>
 					</div>
-					<div class="compare-row">
-						<span>Fit to your process</span>
-						<span class="muted">Variable</span>
-						<span class="muted">Rigid templates</span>
-						<span class="ours">Built around you</span>
+					<p class="who">After the systems are built and running. Maintenance only — not a second build team.</p>
+					<ul>
+						<li>Available after a full build-out, or after a single module handover</li>
+						<li>Uptime, Google sync and WhatsApp API health</li>
+						<li>Minor fixes and small workflow adjustments</li>
+						<li>Priority response within one business day</li>
+						<li>New modules are a new scope, not part of AMC</li>
+					</ul>
+					<a class="btn outline" href="mailto:info@autoworkflow.in?subject=AMC%20%E2%80%94%20AUTOWORKFLOW%20LLC">Talk about AMC</a>
+				</article>
+			</div>
+
+			<div class="out">
+				<h2>We do not do accounts or payment gateways</h2>
+				<p>
+					This is operational MIS. We systemise how the business runs. We are not your accountant and we do not
+					set up how you take payments.
+				</p>
+				<div class="out-grid">
+					<div>
+						<h3>Out of scope</h3>
+						<ul>
+							<li>Bookkeeping, ledgers, Tally, QuickBooks or Xero</li>
+							<li>Tax filing, GST/sales tax returns and statutory audit</li>
+							<li>Payment gateway setup — Stripe, PayPal, or any merchant account</li>
+							<li>Payroll tax calculations and compliance filings</li>
+						</ul>
 					</div>
-					<div class="compare-row">
-						<span>Data ownership</span>
-						<span class="muted">Vendor systems</span>
-						<span class="muted">Vendor cloud</span>
-						<span class="ours">Your Google account</span>
-					</div>
-					<div class="compare-row">
-						<span>Support model</span>
-						<span class="muted">Hourly</span>
-						<span class="muted">Ticket queue</span>
-						<span class="ours">Dedicated team</span>
+					<div>
+						<h3>Still included in operations</h3>
+						<ul>
+							<li>Receivables tracking and collection follow-up</li>
+							<li>Sales logs, outstanding ageing and reminder alerts</li>
+							<li>Purchase approvals and vendor follow-up</li>
+							<li>The data stays in your Google account</li>
+						</ul>
 					</div>
 				</div>
 			</div>
 
-			<!-- Process -->
-			<div class="process-box" id="process">
-				<h2>How the engagement works</h2>
-				<div class="process-grid">
-					<div class="step">
-						<span class="step-num">01</span>
-						<h4>Process audit</h4>
-						<p>A 20–30 minute call and a walkthrough of your current sheets, approvals and bottlenecks.</p>
+			<div class="table-wrap">
+				<h2>Compare the two ways to start</h2>
+				<div class="table">
+					<div class="row head">
+						<span>Feature</span>
+						<span>Single module</span>
+						<span class="us">Every month</span>
+						<span>AMC</span>
 					</div>
-					<div class="step">
-						<span class="step-num">02</span>
-						<h4>Blueprint</h4>
-						<p>Module sequence, data model and reporting plan, agreed in writing before we build.</p>
+					<div class="row">
+						<span>Price</span>
+						<span>$2,999 once</span>
+						<span class="us">$1,999 / month</span>
+						<span>$599 / month</span>
 					</div>
-					<div class="step">
-						<span class="step-num">03</span>
-						<h4>Build</h4>
-						<p>One module live every one to four weeks, with training and SOPs as each one ships.</p>
+					<div class="row">
+						<span>What gets built</span>
+						<span>1 module</span>
+						<span class="us">Every module you need, in sequence</span>
+						<span>Nothing new</span>
 					</div>
-					<div class="step">
-						<span class="step-num">04</span>
-						<h4>Run &amp; improve</h4>
-						<p>Daily support, adjustments and new modules as the business changes.</p>
+					<div class="row">
+						<span>Timeline</span>
+						<span>1–4 weeks</span>
+						<span class="us">1–4 weeks per module</span>
+						<span>Ongoing care</span>
+					</div>
+					<div class="row">
+						<span>Day-to-day support</span>
+						<span>30 days after launch</span>
+						<span class="us">Daily, while you are on the plan</span>
+						<span>Fixes and small tweaks</span>
+					</div>
+					<div class="row">
+						<span>Training</span>
+						<span>Handover session</span>
+						<span class="us">Training with every module</span>
+						<span>As needed for fixes</span>
+					</div>
+					<div class="row">
+						<span>Per-user licence</span>
+						<span>$0</span>
+						<span class="us">$0</span>
+						<span>$0</span>
+					</div>
+					<div class="row">
+						<span>Accounts &amp; payment gateways</span>
+						<span>Not included</span>
+						<span class="us">Not included</span>
+						<span>Not included</span>
+					</div>
+				</div>
+				<p class="table-note">
+					A single module is $2,999. The monthly plan is $1,999 and keeps building. That is why most clients
+					choose Every Month instead of buying modules one at a time.
+				</p>
+			</div>
+
+			<div class="included" id="process">
+				<h2>What the monthly plan actually covers</h2>
+				<div class="included-grid">
+					<div>
+						<h3>Workspace foundation</h3>
+						<p>Shared drives, roles and forms, set up so the team can use them without breaking the data.</p>
+					</div>
+					<div>
+						<h3>Operational apps</h3>
+						<p>AppSheet or a custom web app for CRM, production, purchase, inventory and HR.</p>
+					</div>
+					<div>
+						<h3>Owner dashboards</h3>
+						<p>Looker Studio for sales, operations, receivables and staff performance.</p>
+					</div>
+					<div>
+						<h3>Alerts &amp; approvals</h3>
+						<p>WhatsApp and email for reminders, escalations and approval steps.</p>
+					</div>
+					<div>
+						<h3>SOPs &amp; KRA/KPI</h3>
+						<p>Checklists, scorecards and a written way of working for each department we cover.</p>
+					</div>
+					<div>
+						<h3>A person, not a ticket queue</h3>
+						<p>The same team that builds the system answers the daily questions.</p>
 					</div>
 				</div>
 			</div>
 
-			<!-- FAQ -->
-			<div class="faq-block">
+			<div class="faq">
 				<h2>Pricing questions</h2>
-				<details>
-					<summary>Who invoices us, and in which currency?</summary>
-					<p>AUTOWORKFLOW LLC, registered in Wyoming, USA, invoices in USD. Payment by card or ACH/wire transfer.</p>
+				<details open>
+					<summary>Do you do accounts?</summary>
+					<p>No. We do not keep books, file taxes, run audits, or set up payment gateways. Receivables tracking and collection reminders are part of operations. The accounting system stays with your accountant.</p>
 				</details>
 				<details>
-					<summary>Do we pay more as we add staff?</summary>
-					<p>No. The monthly fee does not change with headcount. We do not resell per-seat licences, so adding users costs you nothing.</p>
+					<summary>Why is one module close in price to a month of the retainer?</summary>
+					<p>On purpose. $2,999 buys one system. $1,999 a month buys the team that keeps building the rest. If you need the whole operation systemised, the monthly plan is the one to take.</p>
 				</details>
 				<details>
-					<summary>How many staff can the system handle?</summary>
-					<p>In practice, 20–150 active users per app module is the safe operating range, and 500+ across separate department apps. If your volume needs a different backend, we will say so before you sign.</p>
+					<summary>Who invoices us?</summary>
+					<p>AUTOWORKFLOW LLC, Wyoming, USA, invoices in USD. Card or ACH/wire. This is our invoice to you for the engagement. It is not a payment gateway we install inside your business.</p>
 				</details>
 				<details>
-					<summary>Who owns the data and the accounts?</summary>
-					<p>You do. Everything is built inside your Google Workspace, under your accounts. If we part ways, the system stays with you.</p>
+					<summary>Does the fee go up when we add staff?</summary>
+					<p>No. We do not charge per user. A practical, low-risk range is about 20 to 150 people actively using one app. Larger teams are split across separate department apps so one script is not carrying everyone at once.</p>
 				</details>
 				<details>
-					<summary>What happens if we need a new module?</summary>
-					<p>On the monthly plan, new modules are part of the partnership — we agree the sequence and build them in turn. On the single module plan, a new module is a new scope.</p>
+					<summary>Who owns the system?</summary>
+					<p>You do. It is built in your Google Workspace, on your accounts. If we stop, the sheets, apps and data stay with you.</p>
 				</details>
 				<details>
 					<summary>Can we cancel?</summary>
-					<p>Yes. The monthly plan runs month to month with 30 days' notice. The single module build and the AMC have their own terms, set out in the agreement.</p>
+					<p>Yes. The monthly plan is month to month with 30 days’ notice. We do not force a one-year lock-in. The founding rate, if you take it, is held for twelve months.</p>
 				</details>
 			</div>
 
-			<div class="cta-box">
+			<div class="cta">
 				<div>
 					<h2>Not sure which plan fits?</h2>
-					<p>Send us your current process. We will tell you what to build first — and what you do not need.</p>
+					<p>Send the process you want systemised. We will say what to build first, how long it takes, and what we will not take on.</p>
 				</div>
-				<a href="mailto:info@autoworkflow.in?subject=Book%20a%2020-min%20call" class="btn-cta">Book a 20-min call</a>
+				<a class="btn-primary" href="mailto:info@autoworkflow.in?subject=Book%20a%2020-min%20call">Book a 20-min call</a>
 			</div>
 		</div>
 	</section>
 
 	<style>
-		.page-banner {
-			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
-			color: #ffffff;
-			padding: 4rem 0 3.5rem;
+		.pricing-page {
+			background:
+				radial-gradient(900px 420px at 80% -10%, rgba(232, 240, 254, 0.9), transparent 60%),
+				radial-gradient(700px 380px at 10% 0%, rgba(230, 244, 234, 0.8), transparent 55%),
+				#fff;
+			padding: 4.5rem 0 4rem;
 		}
-		.page-banner h1 {
-			font-size: clamp(1.9rem, 3.6vw, 2.8rem);
-			line-height: 1.15;
-			margin: 0.5rem 0 1rem;
-			max-width: 760px;
-		}
-		.page-banner p {
-			color: #cbd5e1;
-			max-width: 680px;
-		}
-		.banner-tag {
-			display: inline-block;
-			color: #60a5fa;
-			font-size: 0.78rem;
-			font-weight: 700;
-			text-transform: uppercase;
-			letter-spacing: 1.6px;
-		}
-		.banner-chips {
-			display: flex;
-			gap: 0.6rem;
-			flex-wrap: wrap;
-			margin-top: 1.5rem;
-		}
-		.banner-chips span {
-			font-size: 0.75rem;
-			font-weight: 600;
-			color: #e2e8f0;
-			background: rgba(255, 255, 255, 0.08);
-			border: 1px solid rgba(255, 255, 255, 0.15);
-			padding: 0.3rem 0.75rem;
-			border-radius: 999px;
-		}
-
-		.pricing-section {
-			background: #f8fafc;
-			padding: 3.5rem 0 4.5rem;
-		}
-
-		.founding {
-			display: flex;
-			justify-content: space-between;
+		.hero { text-align: center; max-width: 760px; margin: 0 auto 2.25rem; }
+		.trust-pill {
+			display: inline-flex;
 			align-items: center;
-			gap: 2rem;
-			flex-wrap: wrap;
-			background: #eff6ff;
-			border: 1px solid #bfdbfe;
-			border-radius: 12px;
-			padding: 1.75rem 2rem;
-			margin-bottom: 2.5rem;
-		}
-		.founding h3 { font-size: 1.15rem; margin: 0.35rem 0 0.25rem; }
-		.founding p { color: #475569; font-size: 0.9rem; }
-		.founding-tag {
-			font-size: 0.7rem;
-			font-weight: 800;
-			text-transform: uppercase;
-			letter-spacing: 1.2px;
-			color: #1d4ed8;
-		}
-		.founding-options {
-			display: flex;
-			gap: 1rem;
-			flex-wrap: wrap;
-		}
-		.founding-options div {
-			background: #ffffff;
-			border: 1px solid #dbeafe;
-			border-radius: 9px;
-			padding: 0.85rem 1.1rem;
-			min-width: 200px;
-		}
-		.founding-options strong {
-			display: block;
-			font-size: 0.7rem;
-			text-transform: uppercase;
-			letter-spacing: 1px;
-			color: #64748b;
-			margin-bottom: 0.2rem;
-		}
-		.founding-options span { font-size: 0.9rem; color: #0f172a; }
-
-		.pricing-grid {
-			display: grid;
-			grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-			gap: 1.75rem;
-			align-items: stretch;
-		}
-		.price-card {
-			background: #ffffff;
-			border: 1px solid #e2e8f0;
-			border-radius: 12px;
-			padding: 2rem;
-			display: flex;
-			flex-direction: column;
-			justify-content: space-between;
-			position: relative;
-		}
-		.price-card.featured {
-			border: 2px solid #2563eb;
-			box-shadow: 0 18px 34px rgba(37, 99, 235, 0.12);
-		}
-		.popular-ribbon {
-			position: absolute;
-			top: -13px;
-			right: 22px;
-			background: #2563eb;
-			color: #ffffff;
-			font-size: 0.68rem;
-			font-weight: 800;
-			text-transform: uppercase;
-			letter-spacing: 1px;
-			padding: 0.25rem 0.8rem;
-			border-radius: 50px;
-		}
-		.tier-badge {
-			display: inline-block;
-			font-size: 0.7rem;
-			font-weight: 700;
-			text-transform: uppercase;
-			letter-spacing: 1.1px;
-			color: #475569;
-			background: #f1f5f9;
-			padding: 0.22rem 0.65rem;
-			border-radius: 4px;
-			margin-bottom: 0.7rem;
-		}
-		.tier-badge.gold { background: #dbeafe; color: #1d4ed8; }
-		.price-card h3 { font-size: 1.35rem; color: #0f172a; margin-bottom: 0.45rem; }
-		.plan-desc { color: #64748b; font-size: 0.88rem; margin-bottom: 1.25rem; }
-		.price-box {
-			padding: 0.9rem 0 0.35rem;
-			border-top: 1px solid #f1f5f9;
-			display: flex;
-			align-items: baseline;
-			gap: 0.15rem;
-		}
-		.currency { font-size: 1.3rem; font-weight: 700; color: #0f172a; }
-		.amount { font-size: 2.4rem; font-weight: 800; color: #0f172a; line-height: 1; }
-		.period { font-size: 0.88rem; color: #64748b; margin-left: 0.2rem; }
-		.price-note {
-			font-size: 0.78rem;
-			color: #94a3b8;
-			padding-bottom: 1.1rem;
-			border-bottom: 1px solid #f1f5f9;
+			gap: 0.45rem;
+			background: #fff;
+			border: 1px solid #dadce0;
+			border-radius: 999px;
+			padding: 0.35rem 0.85rem;
+			font-size: 0.8rem;
+			color: #3c4043;
 			margin-bottom: 1.1rem;
 		}
-		.feature-list { list-style: none; flex-grow: 1; }
-		.feature-list li {
+		.dot {
+			width: 8px;
+			height: 8px;
+			border-radius: 50%;
+			background: #188038;
+		}
+		.hero h1 {
+			font-size: clamp(2rem, 4vw, 3rem);
+			font-weight: 700;
+			color: #202124;
+			letter-spacing: -0.03em;
+			margin-bottom: 0.75rem;
+		}
+		.hero h1 span { color: #188038; font-weight: 700; }
+		.hero p { color: #5f6368; font-size: 1.02rem; }
+
+		.stats {
+			display: grid;
+			grid-template-columns: repeat(4, 1fr);
+			gap: 1rem;
+			max-width: 920px;
+			margin: 0 auto 1.5rem;
+		}
+		.stat {
+			background: #fff;
+			border: 1px solid #e8eaed;
+			border-radius: 14px;
+			padding: 1rem 0.5rem 0.9rem;
+			text-align: center;
+			box-shadow: 0 1px 2px rgba(60, 64, 67, 0.08);
+			border-top: 3px solid #dadce0;
+		}
+		.stat.blue { border-top-color: #1a73e8; }
+		.stat.green { border-top-color: #188038; }
+		.stat.yellow { border-top-color: #f9ab00; }
+		.stat.red { border-top-color: #d93025; }
+		.stat strong { display: block; font-size: 1.35rem; color: #202124; font-weight: 700; }
+		.stat span { font-size: 0.78rem; color: #5f6368; }
+
+		.founding {
+			max-width: 920px;
+			margin: 0 auto 1.75rem;
+			background: #e8f0fe;
+			border: 1px solid #d2e3fc;
+			color: #174ea6;
+			border-radius: 12px;
+			padding: 0.9rem 1.1rem;
+			font-size: 0.92rem;
+			text-align: center;
+		}
+		.founding strong { color: #174ea6; }
+
+		.cards {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 1.15rem;
+			align-items: stretch;
+		}
+		.card {
+			background: #fff;
+			border: 1px solid #e8eaed;
+			border-radius: 16px;
+			padding: 1.5rem 1.35rem 1.35rem;
+			box-shadow: 0 1px 2px rgba(60, 64, 67, 0.12), 0 8px 24px rgba(60, 64, 67, 0.06);
+			display: flex;
+			flex-direction: column;
+			border-top: 4px solid #1a73e8;
+		}
+		.card.green { border-top-color: #188038; }
+		.card.featured {
+			border: 2px solid #d93025;
+			border-top-width: 2px;
 			position: relative;
-			padding-left: 1.4rem;
-			font-size: 0.88rem;
-			color: #334155;
-			margin-bottom: 0.65rem;
+			transform: translateY(-6px);
+		}
+		.ribbon {
+			position: absolute;
+			top: -14px;
+			left: 50%;
+			transform: translateX(-50%);
+			background: #d93025;
+			color: #fff;
+			font-size: 0.68rem;
+			font-weight: 700;
+			letter-spacing: 0.04em;
+			text-transform: uppercase;
+			padding: 0.28rem 0.7rem;
+			border-radius: 999px;
+			white-space: nowrap;
+		}
+		.pill {
+			display: inline-block;
+			align-self: flex-start;
+			font-size: 0.68rem;
+			font-weight: 700;
+			letter-spacing: 0.06em;
+			text-transform: uppercase;
+			color: #1a73e8;
+			background: #e8f0fe;
+			border-radius: 999px;
+			padding: 0.22rem 0.6rem;
+			margin-bottom: 0.85rem;
+		}
+		.card.featured .pill { color: #c5221f; background: #fce8e6; }
+		.card.green .pill { color: #137333; background: #e6f4ea; }
+		.price { display: flex; align-items: baseline; gap: 0.35rem; margin-bottom: 0.55rem; }
+		.amount { font-size: 2.15rem; font-weight: 700; color: #202124; letter-spacing: -0.03em; line-height: 1; }
+		.unit { color: #5f6368; font-size: 0.9rem; }
+		.who { color: #5f6368; font-size: 0.88rem; margin-bottom: 0.9rem; }
+		.card ul { list-style: none; flex-grow: 1; }
+		.card li {
+			position: relative;
+			padding-left: 1.15rem;
+			font-size: 0.86rem;
+			color: #3c4043;
+			margin-bottom: 0.55rem;
 			line-height: 1.45;
 		}
-		.feature-list li::before {
-			content: '✓';
-			position: absolute;
-			left: 0;
-			color: #16a34a;
-			font-weight: 800;
-		}
-		.btn-primary, .btn-outline {
+		.card li::before { content: '✓'; position: absolute; left: 0; color: #1a73e8; font-weight: 700; }
+		.card.featured li::before { color: #d93025; }
+		.card.green li::before { color: #188038; }
+		.btn {
 			display: block;
 			text-align: center;
-			padding: 0.75rem 1.2rem;
-			border-radius: 6px;
-			font-weight: 700;
-			font-size: 0.9rem;
-			margin-top: 1.25rem;
-			transition: 0.2s;
+			margin-top: 1rem;
+			padding: 0.7rem 1rem;
+			border-radius: 8px;
+			font-weight: 500;
+			font-size: 0.92rem;
 		}
-		.btn-primary { background: #2563eb; color: #ffffff; }
-		.btn-primary:hover { background: #1d4ed8; }
-		.btn-outline { border: 1px solid #0f172a; color: #0f172a; }
-		.btn-outline:hover { background: #0f172a; color: #ffffff; }
+		.btn.solid { background: #1a73e8; color: #fff; }
+		.btn.solid:hover { background: #1967d2; }
+		.btn.outline { border: 1px solid #dadce0; color: #1a73e8; }
+		.btn.outline:hover { background: #f6faff; }
 
-		.included {
-			margin-top: 3.5rem;
-			background: #ffffff;
-			border: 1px solid #e2e8f0;
-			border-radius: 12px;
-			padding: 2.5rem;
+		.out {
+			margin-top: 2rem;
+			background: #fff;
+			border: 1px solid #f9e2a6;
+			border-left: 4px solid #f9ab00;
+			border-radius: 14px;
+			padding: 1.5rem 1.5rem 1.25rem;
 		}
-		.included h2 { font-size: 1.6rem; text-align: center; margin-bottom: 2rem; }
-		.included-grid {
+		.out h2 { font-size: 1.25rem; margin-bottom: 0.35rem; }
+		.out > p { color: #5f6368; font-size: 0.92rem; margin-bottom: 1rem; }
+		.out-grid {
 			display: grid;
-			grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-			gap: 1.75rem;
+			grid-template-columns: 1fr 1fr;
+			gap: 1.25rem;
 		}
-		.included-grid h4 { font-size: 0.98rem; color: #0f172a; margin-bottom: 0.35rem; }
-		.included-grid p { font-size: 0.87rem; color: #64748b; }
-
-		.exclusions {
-			margin-top: 1.75rem;
-			background: #fffbeb;
-			border: 1px solid #fde68a;
-			border-radius: 12px;
-			padding: 1.75rem 2rem;
-		}
-		.exclusions h3 { font-size: 1rem; color: #92400e; margin-bottom: 0.75rem; }
-		.exclusions ul { list-style: none; display: grid; gap: 0.4rem; }
-		.exclusions li {
+		.out h3 { font-size: 0.92rem; margin-bottom: 0.45rem; }
+		.out ul { list-style: none; }
+		.out li {
 			font-size: 0.88rem;
-			color: #78350f;
-			padding-left: 1.1rem;
+			color: #3c4043;
+			padding: 0.28rem 0 0.28rem 1rem;
 			position: relative;
 		}
-		.exclusions li::before { content: '—'; position: absolute; left: 0; }
-		.exclusions p { font-size: 0.85rem; color: #92400e; margin-top: 0.9rem; }
+		.out li::before { content: '–'; position: absolute; left: 0; color: #80868b; }
 
-		.compare { margin-top: 3.5rem; }
-		.compare h2 { font-size: 1.6rem; text-align: center; margin-bottom: 1.75rem; }
-		.compare-table {
-			background: #ffffff;
-			border: 1px solid #e2e8f0;
-			border-radius: 12px;
+		.table-wrap { margin-top: 2.75rem; }
+		.table-wrap h2, .included h2, .faq h2 {
+			text-align: center;
+			font-size: 1.6rem;
+			margin-bottom: 1.25rem;
+		}
+		.table {
+			background: #fff;
+			border: 1px solid #e8eaed;
+			border-radius: 14px;
 			overflow: hidden;
 		}
-		.compare-row {
+		.row {
 			display: grid;
-			grid-template-columns: 1.4fr 1fr 1fr 1fr;
-			gap: 1rem;
-			padding: 0.85rem 1.25rem;
-			border-bottom: 1px solid #f1f5f9;
-			font-size: 0.85rem;
+			grid-template-columns: 1.3fr 1fr 1.3fr 1fr;
+			gap: 0.75rem;
+			padding: 0.8rem 1.1rem;
+			border-bottom: 1px solid #f1f3f4;
+			font-size: 0.86rem;
+			color: #3c4043;
 		}
-		.compare-row:last-child { border-bottom: none; }
-		.compare-row.head {
-			background: #f8fafc;
+		.row:last-child { border-bottom: none; }
+		.row.head {
+			background: #f8f9fa;
+			font-size: 0.75rem;
 			font-weight: 700;
-			font-size: 0.78rem;
+			letter-spacing: 0.04em;
 			text-transform: uppercase;
-			letter-spacing: 0.5px;
-			color: #475569;
+			color: #5f6368;
 		}
-		.compare-row .ours { color: #1d4ed8; font-weight: 700; }
-		.compare-row.head .ours { color: #1d4ed8; }
-		.muted { color: #64748b; }
-
-		.process-box {
-			margin-top: 3.5rem;
-			background: #ffffff;
-			border: 1px solid #e2e8f0;
-			border-radius: 12px;
-			padding: 2.5rem;
-		}
-		.process-box h2 { text-align: center; font-size: 1.6rem; margin-bottom: 2rem; }
-		.process-grid {
-			display: grid;
-			grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-			gap: 1.75rem;
-		}
-		.step-num {
-			display: inline-block;
-			font-weight: 800;
-			font-size: 0.8rem;
-			color: #2563eb;
-			background: #eff6ff;
-			padding: 0.25rem 0.6rem;
-			border-radius: 6px;
-			margin-bottom: 0.7rem;
-		}
-		.step h4 { color: #0f172a; font-size: 1.02rem; margin-bottom: 0.35rem; }
-		.step p { color: #64748b; font-size: 0.87rem; }
-
-		.faq-block { margin-top: 3.5rem; max-width: 820px; margin-left: auto; margin-right: auto; }
-		.faq-block h2 { font-size: 1.6rem; text-align: center; margin-bottom: 1.5rem; }
-		.faq-block details {
-			background: #ffffff;
-			border: 1px solid #e2e8f0;
-			border-radius: 9px;
-			padding: 1rem 1.25rem;
-			margin-bottom: 0.65rem;
-		}
-		.faq-block summary {
-			cursor: pointer;
-			font-weight: 600;
-			font-size: 0.93rem;
-			color: #0f172a;
-		}
-		.faq-block p {
-			margin-top: 0.6rem;
+		.row .us { color: #174ea6; font-weight: 700; }
+		.table-note {
+			text-align: center;
+			color: #5f6368;
 			font-size: 0.88rem;
-			color: #475569;
+			margin-top: 0.9rem;
 		}
 
-		.cta-box {
-			margin-top: 3.5rem;
-			background: linear-gradient(120deg, #0f172a, #1e293b);
-			color: #ffffff;
-			padding: 2.5rem;
-			border-radius: 14px;
+		.included { margin-top: 2.75rem; }
+		.included-grid {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 1rem;
+		}
+		.included-grid div {
+			background: #fff;
+			border: 1px solid #e8eaed;
+			border-radius: 12px;
+			padding: 1.15rem 1.15rem 1.05rem;
+		}
+		.included-grid h3 { font-size: 0.95rem; margin-bottom: 0.3rem; }
+		.included-grid p { font-size: 0.86rem; color: #5f6368; }
+
+		.faq { margin-top: 2.75rem; max-width: 820px; margin-left: auto; margin-right: auto; }
+		.faq details {
+			background: #fff;
+			border: 1px solid #e8eaed;
+			border-radius: 10px;
+			padding: 0.95rem 1.1rem;
+			margin-bottom: 0.55rem;
+		}
+		.faq summary { cursor: pointer; font-weight: 500; color: #202124; }
+		.faq p { margin-top: 0.5rem; font-size: 0.9rem; color: #5f6368; }
+
+		.cta {
+			margin-top: 2.5rem;
+			background: #202124;
+			color: #fff;
+			border-radius: 16px;
+			padding: 2rem 2.1rem;
 			display: flex;
 			justify-content: space-between;
 			align-items: center;
-			gap: 2rem;
+			gap: 1.5rem;
 			flex-wrap: wrap;
 		}
-		.cta-box h2 { font-size: 1.6rem; margin-bottom: 0.35rem; }
-		.cta-box p { color: #cbd5e1; max-width: 520px; }
-		.btn-cta {
-			background: #ffffff;
-			color: #0f172a;
-			padding: 0.75rem 1.4rem;
-			border-radius: 7px;
-			font-weight: 700;
-			font-size: 0.9rem;
-			white-space: nowrap;
-		}
-		.btn-cta:hover { background: #e2e8f0; }
+		.cta h2 { font-size: 1.45rem; margin-bottom: 0.3rem; color: #fff; }
+		.cta p { color: #bdc1c6; max-width: 560px; font-size: 0.92rem; }
 
-		@media (max-width: 760px) {
-			.compare-row {
-				grid-template-columns: 1fr auto;
-				font-size: 0.8rem;
-				padding: 0.7rem 1rem;
-			}
-			.compare-row span:nth-child(2),
-			.compare-row span:nth-child(3) {
-				display: none;
-			}
-			.compare-row span:nth-child(1) {
-				font-weight: 700;
-			}
-			.compare-row.head span:nth-child(1) {
-				display: none;
-			}
-			.founding, .cta-box { padding: 1.5rem; }
-			.included, .process-box { padding: 1.5rem; }
+		@media (max-width: 980px) {
+			.cards, .stats, .included-grid, .out-grid { grid-template-columns: 1fr 1fr; }
+			.card.featured { transform: none; }
+		}
+		@media (max-width: 720px) {
+			.cards, .stats, .included-grid, .out-grid { grid-template-columns: 1fr; }
+			.row { grid-template-columns: 1.2fr 1fr; }
+			.row span:nth-child(2),
+			.row span:nth-child(4) { display: none; }
 		}
 	</style>
 </MainLayout>

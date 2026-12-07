@@ -1,4 +1,4 @@
----
+﻿---
 import MainLayout from '../layouts/MainLayout.astro';
 ---
 
@@ -89,15 +89,15 @@ import MainLayout from '../layouts/MainLayout.astro';
 
 	<style>
 		.page-header {
-			background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
-			color: #ffffff;
+			background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+			color: #202124;
 			padding: 4rem 0 3.25rem;
 		}
 		.badge {
 			display: inline-block;
-			background: rgba(56, 189, 248, 0.14);
-			color: #38bdf8;
-			border: 1px solid rgba(56, 189, 248, 0.35);
+			background: #e8f0fe;
+			color: #1a73e8;
+			border: 1px solid #d2e3fc;
 			padding: 0.3rem 0.85rem;
 			border-radius: 999px;
 			font-size: 0.72rem;
@@ -107,9 +107,9 @@ import MainLayout from '../layouts/MainLayout.astro';
 			margin-bottom: 1rem;
 		}
 		.page-header h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); margin-bottom: 0.85rem; max-width: 760px; }
-		.page-header p { color: #cbd5e1; max-width: 660px; }
+		.page-header p { color: #5f6368; max-width: 660px; }
 
-		.body { background: #f8fafc; padding: 3.5rem 0 4.5rem; }
+		.body { background: #f8f9fa; padding: 3.5rem 0 4.5rem; }
 		.grid {
 			display: grid;
 			grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -117,12 +117,12 @@ import MainLayout from '../layouts/MainLayout.astro';
 		}
 		.card {
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 12px;
 			padding: 2rem;
 		}
 		.card h2 { font-size: 1.2rem; margin-bottom: 0.7rem; }
-		.card p { color: #475569; font-size: 0.91rem; margin-bottom: 0.9rem; }
+		.card p { color: #5f6368; font-size: 0.91rem; margin-bottom: 0.9rem; }
 
 		.facts {
 			margin-top: 1.5rem;
@@ -130,17 +130,17 @@ import MainLayout from '../layouts/MainLayout.astro';
 			grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 			gap: 1.25rem;
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 12px;
 			padding: 1.75rem 2rem;
 		}
-		.facts strong { display: block; font-size: 0.85rem; color: #0f172a; margin-bottom: 0.2rem; }
-		.facts span { font-size: 0.82rem; color: #64748b; }
+		.facts strong { display: block; font-size: 0.85rem; color: #202124; margin-bottom: 0.2rem; }
+		.facts span { font-size: 0.82rem; color: #5f6368; }
 
 		.nos {
 			margin-top: 1.5rem;
 			background: #ffffff;
-			border: 1px solid #e2e8f0;
+			border: 1px solid #dadce0;
 			border-radius: 12px;
 			padding: 2rem;
 		}
@@ -150,13 +150,13 @@ import MainLayout from '../layouts/MainLayout.astro';
 			position: relative;
 			padding-left: 1.3rem;
 			font-size: 0.88rem;
-			color: #475569;
+			color: #5f6368;
 		}
-		.nos li::before { content: '—'; position: absolute; left: 0; color: #94a3b8; }
+		.nos li::before { content: '—'; position: absolute; left: 0; color: #80868b; }
 
 		.cta-box {
 			margin-top: 1.5rem;
-			background: linear-gradient(120deg, #0f172a, #1e293b);
+			background: #202124;
 			color: #ffffff;
 			padding: 2.25rem;
 			border-radius: 14px;
@@ -167,16 +167,16 @@ import MainLayout from '../layouts/MainLayout.astro';
 			flex-wrap: wrap;
 		}
 		.cta-box h2 { font-size: 1.4rem; margin-bottom: 0.3rem; }
-		.cta-box p { color: #cbd5e1; font-size: 0.9rem; }
+		.cta-box p { color: #bdc1c6; font-size: 0.9rem; }
 		.btn-cta {
 			background: #ffffff;
-			color: #0f172a;
+			color: #202124;
 			padding: 0.7rem 1.35rem;
 			border-radius: 7px;
 			font-weight: 700;
 			font-size: 0.88rem;
 			white-space: nowrap;
 		}
-		.btn-cta:hover { background: #e2e8f0; }
+		.btn-cta:hover { background: #dadce0; }
 	</style>
 </MainLayout>
